@@ -1,3 +1,4 @@
+#[cfg(not(target_family = "wasm"))]
 use proptest::prelude::*;
 use tape_kit::{Candle, Tape, TapeError, TapeMeta, Timeframe};
 
@@ -62,6 +63,7 @@ fn empty_tape_rejected() {
     assert_eq!(Tape::new(meta(), vec![]).unwrap_err(), TapeError::Empty);
 }
 
+#[cfg(not(target_family = "wasm"))]
 proptest! {
     #![proptest_config(ProptestConfig::with_cases(512))]
     #[test]

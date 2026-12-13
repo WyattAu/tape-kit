@@ -1,6 +1,8 @@
 //! The estate.data envelope round-trip is the D-01 deliverable: a tape
 //! that survives serialize -> parse must be invariant-identical.
 
+#![cfg(feature = "json")]
+
 use tape_kit::{Candle, Tape, TapeMeta, Timeframe};
 
 #[test]
