@@ -247,23 +247,34 @@ impl Tape {
     ///
     /// Exchange calendars (weekend/holiday closes) produce expected
     /// gaps; callers pass `ignore_weekends` for daily equity tapes.
+    /// Holidays are never skipped: a daily gap over a holiday is
+    /// reported so callers can classify it against a market calendar.
+    ///
+    /// Daily bars are compared on UTC day numbers, not milliseconds:
+    /// the market clock shifts by an hour at DST boundaries, which is
+    /// not a missing bar.
     #[must_use]
     pub fn detect_gaps(&self, ignore_weekends: bool) -> Vec<TapeError> {
         let step = self.meta.timeframe.step_ms();
+        let daily = self.meta.timeframe == Timeframe::Daily;
         let mut gaps = Vec::new();
         for w in self.candles.windows(2) {
             let (a, b) = (w[0], w[1]);
             if b.ts <= a.ts {
                 continue;
             }
-            let mut expected = a.ts + step;
-            if ignore_weekends && self.meta.timeframe == Timeframe::Daily {
-                // advance over Sat/Sun (unix ms epoch day: 5=Sat, 6=Sun)
-                while ((expected / 86_400_000 + 4) % 7) >= 5 {
-                    expected += step;
+            let missed = if daily {
+                let mut expected_day = a.ts.div_euclid(DAY_MS) + 1;
+                if ignore_weekends {
+                    while is_weekend_day(expected_day) {
+                        expected_day += 1;
+                    }
                 }
-            }
-            if b.ts > expected {
+                b.ts.div_euclid(DAY_MS) > expected_day
+            } else {
+                b.ts > a.ts + step
+            };
+            if missed {
                 gaps.push(TapeError::Gap {
                     from: a.ts,
                     to: b.ts,
@@ -273,6 +284,17 @@ impl Tape {
         }
         gaps
     }
+}
+
+/// One UTC day in milliseconds.
+const DAY_MS: i64 = 86_400_000;
+
+/// Saturday/Sunday for a unix day number.
+///
+/// 1970-01-01 (day 0) was a Thursday, so the Monday-based weekday is
+/// `(day + 3) mod 7` and the weekend is 5 (Sat) and 6 (Sun).
+fn is_weekend_day(day: i64) -> bool {
+    (day + 3).rem_euclid(7) >= 5
 }
 
 #[cfg(feature = "json")]

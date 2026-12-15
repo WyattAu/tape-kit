@@ -43,9 +43,9 @@ fn rejects_inverted_ohlc() {
 
 #[test]
 fn detects_weekend_gap_in_daily_tape() {
-    // Fri 2026-12-04 00:00 UTC = 1764806400000; next bar Mon 2026-12-07.
-    let fri = 1_764_806_400_000_i64;
-    let mon = fri + 3 * 86_400_000;
+    // Fri 2026-12-04 14:30 UTC -> Mon 2026-12-07 14:30 UTC (market clock).
+    let fri = 1_796_394_600_000_i64;
+    let mon = 1_796_653_800_000_i64;
     let tape = Tape::new(
         TapeMeta::new("SPY", Timeframe::Daily, "ingest:yahoo"),
         vec![
@@ -58,6 +58,52 @@ fn detects_weekend_gap_in_daily_tape() {
     assert!(tape.detect_gaps(true).is_empty());
     // without weekend awareness: one gap
     assert_eq!(tape.detect_gaps(false).len(), 1);
+}
+
+#[test]
+fn daily_gaps_ignore_dst_shift() {
+    // Fri 2025-10-31 13:30 UTC -> Mon 2025-11-03 14:30 UTC: the US market
+    // clock falls back one hour over the weekend; 73h is not a gap.
+    let fri = 1_761_917_400_000_i64;
+    let mon = 1_762_180_200_000_i64;
+    assert_eq!(mon - fri, 73 * 3_600_000);
+    let tape = Tape::new(
+        TapeMeta::new("SPY", Timeframe::Daily, "ingest:yahoo"),
+        vec![
+            candle(fri, 600_00000000, 605_00000000, 595_00000000, 601_00000000),
+            candle(mon, 601_00000000, 610_00000000, 599_00000000, 608_00000000),
+        ],
+    )
+    .expect("valid");
+    assert!(tape.detect_gaps(true).is_empty());
+}
+
+#[test]
+fn daily_gaps_report_holidays() {
+    let pair = |a: i64, b: i64| {
+        Tape::new(
+            TapeMeta::new("SPY", Timeframe::Daily, "ingest:yahoo"),
+            vec![
+                candle(a, 600_00000000, 605_00000000, 595_00000000, 601_00000000),
+                candle(b, 601_00000000, 610_00000000, 599_00000000, 608_00000000),
+            ],
+        )
+        .expect("valid")
+    };
+    // Thu 2026-07-02 -> Mon 2026-07-06: July 3 (observed) closed.
+    assert_eq!(
+        pair(1_783_002_600_000, 1_783_348_200_000)
+            .detect_gaps(true)
+            .len(),
+        1
+    );
+    // Fri 2026-01-16 -> Tue 2026-01-20: MLK Monday closed.
+    assert_eq!(
+        pair(1_768_573_800_000, 1_768_919_400_000)
+            .detect_gaps(true)
+            .len(),
+        1
+    );
 }
 
 #[test]

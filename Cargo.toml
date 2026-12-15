@@ -47,5 +47,9 @@ name = "validate_tapes"
 required-features = ["json"]
 
 [[example]]
+name = "gap_report"
+required-features = ["json"]
+
+[[example]]
 name = "registry_tool"
 required-features = ["registry"]
