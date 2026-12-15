@@ -21,6 +21,10 @@ json = ["std", "dep:serde", "dep:serde_json"]
 # versioned, provenance-stamped series (`quant.registry.v1`) with the
 # estate civil-date core and SHA-256 checksums.
 registry = ["json", "dep:civil-date", "dep:sha2"]
+# `catalog` adds the dataset catalog (D-07): discover every dataset under
+# a data root, emit `quant.catalog.v1`, and validate a stored catalog
+# against the files on disk (hash + span + kind) as a drift gate.
+catalog = ["registry"]
 
 [dependencies]
 thiserror = { version = "2", default-features = false }
@@ -53,3 +57,7 @@ required-features = ["json"]
 [[example]]
 name = "registry_tool"
 required-features = ["registry"]
+
+[[example]]
+name = "catalog_tool"
+required-features = ["catalog"]
