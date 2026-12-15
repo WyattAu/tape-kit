@@ -51,7 +51,11 @@ pub enum TapeError {
     /// `max(open, close) <= high` failed (checked arithmetic).
     OhlcInvariant { at: UnixMs },
     /// A gap in the series relative to the expected cadence.
-    Gap { from: UnixMs, to: UnixMs, expected_step: i64 },
+    Gap {
+        from: UnixMs,
+        to: UnixMs,
+        expected_step: i64,
+    },
     /// Overflow while checking the OHLC invariant.
     Overflow { at: UnixMs },
     /// The tape carries no candles.
@@ -65,7 +69,11 @@ impl fmt::Display for TapeError {
                 write!(f, "non-monotonic time at {at}: prev {prev}")
             }
             Self::OhlcInvariant { at } => write!(f, "OHLC invariant violated at {at}"),
-            Self::Gap { from, to, expected_step } => {
+            Self::Gap {
+                from,
+                to,
+                expected_step,
+            } => {
                 write!(f, "gap from {from} to {to} (expected step {expected_step})")
             }
             Self::Overflow { at } => write!(f, "checked-arithmetic overflow at {at}"),
@@ -147,14 +155,28 @@ impl Candle {
     /// # Errors
     /// [`TapeError::OhlcInvariant`] if the bar is inverted;
     /// [`TapeError::Overflow`] if checked arithmetic overflows.
-    pub fn new(ts: UnixMs, open: i64, high: i64, low: i64, close: i64, volume: u64) -> Result<Self, TapeError> {
+    pub fn new(
+        ts: UnixMs,
+        open: i64,
+        high: i64,
+        low: i64,
+        close: i64,
+        volume: u64,
+    ) -> Result<Self, TapeError> {
         let lo = low.min(open).min(close).min(high);
         let hi = low.checked_add(0).ok_or(TapeError::Overflow { at: ts })?;
         let hi = hi.max(open).max(close).max(high);
         if low != lo || high != hi {
             return Err(TapeError::OhlcInvariant { at: ts });
         }
-        Ok(Self { ts, open, high, low, close, volume })
+        Ok(Self {
+            ts,
+            open,
+            high,
+            low,
+            close,
+            volume,
+        })
     }
 }
 
@@ -242,7 +264,11 @@ impl Tape {
                 }
             }
             if b.ts > expected {
-                gaps.push(TapeError::Gap { from: a.ts, to: b.ts, expected_step: step });
+                gaps.push(TapeError::Gap {
+                    from: a.ts,
+                    to: b.ts,
+                    expected_step: step,
+                });
             }
         }
         gaps
@@ -263,7 +289,8 @@ mod json_codec {
         fmt: String,
         ver: u32,
         kind: String,
-        updatedAt: String,
+        #[serde(rename = "updatedAt")]
+        updated_at: String,
         data: TapeData,
     }
 
@@ -307,7 +334,10 @@ mod json_codec {
             "5m" => Some(Timeframe::FiveMinutes),
             "1h" => Some(Timeframe::OneHour),
             "1d" => Some(Timeframe::Daily),
-            other => other.strip_suffix("ms").and_then(|v| v.parse().ok()).map(Timeframe::CustomMs),
+            other => other
+                .strip_suffix("ms")
+                .and_then(|v| v.parse().ok())
+                .map(Timeframe::CustomMs),
         }
     }
 
@@ -320,7 +350,7 @@ mod json_codec {
             fmt: "estate.data".into(),
             ver: 1,
             kind: "quant.tape.v1".into(),
-            updatedAt: now_iso.into(),
+            updated_at: now_iso.into(),
             data: TapeData {
                 meta: MetaDto {
                     symbol: tape.meta.symbol.clone(),
@@ -331,7 +361,14 @@ mod json_codec {
                 candles: tape
                     .candles()
                     .iter()
-                    .map(|c| CandleDto { ts: c.ts, o: c.open, h: c.high, l: c.low, c: c.close, v: c.volume })
+                    .map(|c| CandleDto {
+                        ts: c.ts,
+                        o: c.open,
+                        h: c.high,
+                        l: c.low,
+                        c: c.close,
+                        v: c.volume,
+                    })
                     .collect(),
             },
         };
@@ -344,8 +381,7 @@ mod json_codec {
     /// [`serde_json::Error`] on malformed JSON; [`super::TapeError`]
     /// on invariant violations (via the envelope's tf-independent checks).
     pub fn from_envelope_str(s: &str) -> Result<Tape, super::TapeError> {
-        let env: Envelope = serde_json::from_str(s)
-            .map_err(|_| super::TapeError::Empty)?;
+        let env: Envelope = serde_json::from_str(s).map_err(|_| super::TapeError::Empty)?;
         let tf = tf_from_str(&env.data.meta.timeframe).unwrap_or(Timeframe::Daily);
         let meta = TapeMeta {
             symbol: env.data.meta.symbol.clone(),
@@ -365,3 +401,8 @@ mod json_codec {
 
 #[cfg(feature = "json")]
 pub use json_codec::{from_envelope_str, to_envelope_string};
+
+#[cfg(feature = "registry")]
+mod registry;
+#[cfg(feature = "registry")]
+pub use registry::*;

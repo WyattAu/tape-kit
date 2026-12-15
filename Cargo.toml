@@ -17,11 +17,18 @@ default = []
 std = []
 # `json` unlocks the estate.data envelope codec (serde_json, std only).
 json = ["std", "dep:serde", "dep:serde_json"]
+# `registry` adds the factor + macro data registry (D-04): keyed,
+# versioned, provenance-stamped series (`quant.registry.v1`) with the
+# estate civil-date core and SHA-256 checksums.
+registry = ["json", "dep:civil-date", "dep:sha2"]
 
 [dependencies]
 thiserror = { version = "2", default-features = false }
 serde = { version = "1", default-features = false, features = ["derive", "alloc"], optional = true }
 serde_json = { version = "1", features = ["std"], optional = true }
+# The estate's one Hinnant civil-date conversion core (dogfooded, zero-dep no_std).
+civil-date = { version = "0.2", optional = true }
+sha2 = { version = "0.10", default-features = false, optional = true }
 
 [dev-dependencies]
 serde_json = "1"
@@ -38,3 +45,7 @@ all-features = true
 [[example]]
 name = "validate_tapes"
 required-features = ["json"]
+
+[[example]]
+name = "registry_tool"
+required-features = ["registry"]

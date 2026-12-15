@@ -12,6 +12,11 @@ Market data tape format (D-01 of the quant workshop). L0 estate kit.
    envelope version, never mutate v1 semantics.
 4. CI is the shared rust-kit workflow, tier a. Never run heavy builds
    locally; CI only.
+5. **Registry series (D-04) are statistics, not money.** `quant.registry.v1`
+   entries store `f64` factor/rate values compared with the documented
+   tolerance (`SERIES_ATOL`/`SERIES_RTOL`, NUMERIC-STANDARD NS-19..NS-25);
+   a missing published value is `None`, never zero. Provenance (source
+   URL, fetch time, SHA-256) is stamped from the raw payload bytes.
 
 ## Known traps
 

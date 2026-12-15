@@ -4,10 +4,10 @@
 //!
 //! Usage: cargo run --features json --example validate-tapes <dir>
 
-use std::path::PathBuf;
-
 fn main() {
-    let dir = std::env::args().nth(1).expect("usage: validate-tapes <dir>");
+    let dir = std::env::args()
+        .nth(1)
+        .expect("usage: validate-tapes <dir>");
     let mut ok = 0;
     let mut bad = 0;
     let mut candles_total = 0u64;

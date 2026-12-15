@@ -48,8 +48,10 @@ fn detects_weekend_gap_in_daily_tape() {
     let mon = fri + 3 * 86_400_000;
     let tape = Tape::new(
         TapeMeta::new("SPY", Timeframe::Daily, "ingest:yahoo"),
-        vec![candle(fri, 600_00000000, 605_00000000, 595_00000000, 601_00000000),
-             candle(mon, 601_00000000, 610_00000000, 599_00000000, 608_00000000)],
+        vec![
+            candle(fri, 600_00000000, 605_00000000, 595_00000000, 601_00000000),
+            candle(mon, 601_00000000, 610_00000000, 599_00000000, 608_00000000),
+        ],
     )
     .expect("valid");
     // the weekend hop is expected for daily equity tapes: no gap reported

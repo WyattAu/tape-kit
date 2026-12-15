@@ -25,3 +25,30 @@ tape.detect_gaps(/* ignore_weekends */ true);
 ## MSRV
 
 Rust 1.85. License: MIT OR Apache-2.0.
+
+## Factor + macro registry (D-04)
+
+The `registry` feature adds keyed, versioned, provenance-stamped datasets
+in an estate.data envelope (`kind: quant.registry.v1`):
+
+- `ff.daily.factors` - Fama-French daily Mkt-RF, SMB, HML, RF (percent
+  per day; the publisher's `-99.99` sentinel is a missing value, never a
+  return)
+- `fred.DTB3` - FRED 3M T-bill secondary-market rate (percent per annum)
+
+Fetch the raw payloads (network path), then parse, normalize, and store
+with the CLI; the SHA-256 provenance is computed from the raw bytes:
+
+```bash
+python3 scripts/fetch_factor_registry.py /fast/quant/raw
+cargo run --features registry --example registry_tool -- \
+  import-ff /fast/quant/raw/F-F_Research_Data_Factors_daily.CSV \
+  /fast/quant/registry 2026-12-15T00:00:00Z
+cargo run --features registry --example registry_tool -- \
+  import-fred /fast/quant/raw/DTB3.csv /fast/quant/registry 2026-12-15T00:00:00Z
+cargo run --features registry --example registry_tool -- \
+  align /fast/quant/registry /fast/quant/tapes/SPY-1d.json
+```
+
+`align_window` joins a tape against the registries: factors on the exact
+UTC day, the T-bill rate carried forward from the last observation.
