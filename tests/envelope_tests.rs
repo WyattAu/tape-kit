@@ -44,6 +44,29 @@ fn envelope_roundtrip_preserves_tape() {
 }
 
 #[test]
+fn envelope_roundtrip_custom_timeframe() {
+    let tf = Timeframe::CustomMs(90_000);
+    assert_eq!(tf.step_ms(), 90_000);
+    let tape = Tape::new(
+        TapeMeta::new("XAUUSD", tf, "ingest:test"),
+        vec![Candle::new(1_000, 10, 12, 9, 11, 5).expect("valid")],
+    )
+    .expect("valid");
+
+    let s = tape_kit::to_envelope_string(&tape, "2026-12-10T00:00:00Z").expect("serialize");
+    let back = tape_kit::from_envelope_str(&s).expect("parse");
+    assert_eq!(back, tape);
+}
+
+#[test]
+fn envelope_rejects_malformed_json() {
+    assert_eq!(
+        tape_kit::from_envelope_str("not an envelope"),
+        Err(tape_kit::TapeError::Empty)
+    );
+}
+
+#[test]
 fn envelope_rejects_invariant_violation_on_parse() {
     // a hand-crafted envelope with an inverted candle must fail at parse
     let bad = r#"{
