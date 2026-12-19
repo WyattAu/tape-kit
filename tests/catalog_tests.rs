@@ -410,3 +410,318 @@ fn markdown_renders_summary_and_detail_tables() {
         "| SPY-1d | `tapes/SPY-1d.json` | 2 | 2024-01-02T00:00:00Z | 2024-01-03T00:00:00Z | ingest:yahoo |"
     ));
 }
+
+// ---------------------------------------------------------------------
+// Error, discovery and rendering edge paths
+// ---------------------------------------------------------------------
+
+#[test]
+fn error_display_covers_every_variant() {
+    let cases = [
+        (
+            CatalogError::Io {
+                path: String::from("tapes/x.json"),
+                error: String::from("permission denied"),
+            },
+            "catalog io error at tapes/x.json: permission denied",
+        ),
+        (CatalogError::BadEnvelope, "malformed catalog envelope"),
+        (
+            CatalogError::WrongKind {
+                kind: String::from("quant.tape.v1"),
+            },
+            "wrong estate.data kind: quant.tape.v1",
+        ),
+        (
+            CatalogError::UnsupportedVersion { version: 7 },
+            "unsupported estate.data version 7",
+        ),
+        (
+            CatalogError::Unrecognized {
+                path: String::from("tapes/x.json"),
+                kind: String::from("quant.foo.v1"),
+            },
+            "unrecognized dataset at tapes/x.json: quant.foo.v1",
+        ),
+        (
+            CatalogError::BadEntry {
+                path: String::from("tapes/x.json"),
+                reason: String::from("bad payload"),
+            },
+            "bad dataset at tapes/x.json: bad payload",
+        ),
+    ];
+    for (error, text) in cases {
+        assert_eq!(error.to_string(), text);
+    }
+}
+
+#[test]
+fn drift_display_covers_every_variant() {
+    let expected = CatalogSpan {
+        first_ts: Some(D1),
+        last_ts: Some(D2),
+        rows: 2,
+    };
+    let found = CatalogSpan {
+        first_ts: Some(D3),
+        last_ts: Some(D3),
+        rows: 1,
+    };
+    let cases: Vec<(CatalogDrift, String)> = vec![
+        (
+            CatalogDrift::Missing {
+                path: String::from("a"),
+            },
+            String::from("missing from disk: a"),
+        ),
+        (
+            CatalogDrift::Unexpected {
+                path: String::from("a"),
+            },
+            String::from("not in catalog: a"),
+        ),
+        (
+            CatalogDrift::Duplicate {
+                path: String::from("a"),
+            },
+            String::from("duplicate catalog entry: a"),
+        ),
+        (
+            CatalogDrift::Unsorted {
+                path: String::from("a"),
+            },
+            String::from("catalog entries not sorted at: a"),
+        ),
+        (
+            CatalogDrift::HashMismatch {
+                path: String::from("a"),
+                expected: String::from("e"),
+                found: String::from("f"),
+            },
+            String::from("sha256 mismatch: a (catalog e, disk f)"),
+        ),
+        (
+            CatalogDrift::SpanMismatch {
+                path: String::from("a"),
+                expected,
+                found,
+            },
+            format!("span mismatch: a (catalog {expected:?}, disk {found:?})"),
+        ),
+        (
+            CatalogDrift::KindMismatch {
+                path: String::from("a"),
+                expected: DatasetKind::Tape,
+                found: DatasetKind::Hl,
+            },
+            String::from("kind mismatch: a (catalog tape, disk hl)"),
+        ),
+    ];
+    for (drift, text) in cases {
+        assert_eq!(drift.to_string(), text);
+    }
+}
+
+#[test]
+fn discovery_walks_nested_dirs_and_skips_hidden_files() {
+    let root = Scratch::new("nested");
+    root.write(
+        "tapes/2024/SPY-1d.json",
+        &tape_envelope("SPY", "ingest:yahoo", &[D1]),
+    );
+    root.write(
+        "tapes/.hidden.json",
+        &tape_envelope("QQQ", "ingest:yahoo", &[D1]),
+    );
+
+    let catalog = build_catalog(&root.path).expect("catalog");
+    let paths: Vec<&str> = catalog
+        .entries
+        .iter()
+        .map(|entry| entry.path.as_str())
+        .collect();
+    assert_eq!(paths, vec!["tapes/2024/SPY-1d.json"]);
+    assert_eq!(catalog.entries[0].name, "SPY-1d");
+}
+
+#[cfg(unix)]
+#[test]
+fn unreadable_directory_is_io_error() {
+    use std::os::unix::fs::PermissionsExt;
+
+    let root = Scratch::new("unreadable-dir");
+    let locked = root.path.join("tapes/locked");
+    std::fs::create_dir_all(&locked).expect("locked dir");
+    std::fs::set_permissions(&locked, std::fs::Permissions::from_mode(0o000)).expect("chmod");
+
+    if std::fs::read_dir(&locked).is_ok() {
+        // Running as root: permission bits do not apply, nothing to assert.
+        std::fs::set_permissions(&locked, std::fs::Permissions::from_mode(0o755)).expect("restore");
+        return;
+    }
+
+    let error = build_catalog(&root.path).expect_err("unreadable dir");
+    assert!(matches!(error, CatalogError::Io { .. }));
+    std::fs::set_permissions(&locked, std::fs::Permissions::from_mode(0o755)).expect("restore");
+}
+
+#[cfg(unix)]
+#[test]
+fn unreadable_dataset_file_is_io_error() {
+    use std::os::unix::fs::PermissionsExt;
+
+    let root = Scratch::new("unreadable-file");
+    let path = root.write(
+        "tapes/SPY-1d.json",
+        &tape_envelope("SPY", "ingest:yahoo", &[D1]),
+    );
+    std::fs::set_permissions(&path, std::fs::Permissions::from_mode(0o000)).expect("chmod");
+
+    if std::fs::read(&path).is_ok() {
+        std::fs::set_permissions(&path, std::fs::Permissions::from_mode(0o644)).expect("restore");
+        return;
+    }
+
+    let error = build_catalog(&root.path).expect_err("unreadable file");
+    assert!(matches!(error, CatalogError::Io { path, .. } if path == "tapes/SPY-1d.json"));
+    std::fs::set_permissions(&path, std::fs::Permissions::from_mode(0o644)).expect("restore");
+}
+
+#[test]
+fn registry_dir_rejects_non_envelopes_and_foreign_envelopes() {
+    let root = Scratch::new("registry-not-envelope");
+    root.write("factors/notes.txt", "not a dataset");
+    let error = build_catalog(&root.path).expect_err("must reject");
+    assert!(matches!(
+        error,
+        CatalogError::Unrecognized { kind, .. } if kind == "<not-an-estate-envelope>"
+    ));
+
+    let root = Scratch::new("registry-wrong-fmt");
+    root.write(
+        "factors/raw.json",
+        r#"{"fmt":"raw.payload","kind":"quant.factors.v1","data":{}}"#,
+    );
+    let error = build_catalog(&root.path).expect_err("must reject");
+    assert!(matches!(
+        error,
+        CatalogError::Unrecognized { kind, .. } if kind == "quant.factors.v1"
+    ));
+
+    let root = Scratch::new("registry-unknown-kind");
+    root.write(
+        "factors/lichess.json",
+        r#"{"fmt":"estate.data","ver":1,"kind":"quant.lichess.v1","updatedAt":"2024-01-01T00:00:00Z","data":{}}"#,
+    );
+    let error = build_catalog(&root.path).expect_err("must reject");
+    assert!(matches!(
+        error,
+        CatalogError::Unrecognized { kind, .. } if kind == "quant.lichess.v1"
+    ));
+}
+
+#[test]
+fn fixtures_classify_registry_family_and_unknown_envelopes() {
+    let root = Scratch::new("fixtures-family");
+    root.write("fixtures/rates.json", RATES_ENVELOPE);
+    root.write("fixtures/ff.json", FACTORS_ENVELOPE);
+    root.write(
+        "fixtures/unknown.json",
+        r#"{"fmt":"estate.data","ver":1,"kind":"quant.lichess.v1","updatedAt":"2024-01-01T00:00:00Z","data":{}}"#,
+    );
+
+    let catalog = build_catalog(&root.path).expect("catalog");
+    let rates = entry(&catalog, "fixtures/rates.json");
+    assert_eq!(rates.envelope_kind.as_deref(), Some("quant.rates.v1"));
+    assert_eq!(rates.span.rows, 2);
+    let factors = entry(&catalog, "fixtures/ff.json");
+    assert_eq!(factors.envelope_kind.as_deref(), Some("quant.factors.v1"));
+    assert_eq!(factors.span.rows, 2);
+
+    let unknown = entry(&catalog, "fixtures/unknown.json");
+    assert_eq!(unknown.envelope_kind.as_deref(), Some("quant.lichess.v1"));
+    assert_eq!(unknown.span, CatalogSpan::default());
+    assert_eq!(unknown.provenance.fetched_at, None);
+}
+
+#[test]
+fn malformed_envelopes_are_bad_entries() {
+    // Tape header, undecodable payload.
+    let root = Scratch::new("bad-tape");
+    root.write(
+        "tapes/SPY-1d.json",
+        r#"{"fmt":"estate.data","ver":1,"kind":"quant.tape.v1","updatedAt":"2024-01-01T00:00:00Z","data":{"meta":{},"candles":[]}}"#,
+    );
+    let error = build_catalog(&root.path).expect_err("bad tape");
+    assert!(matches!(
+        error,
+        CatalogError::BadEntry { path, .. } if path == "tapes/SPY-1d.json"
+    ));
+
+    // Registry header, undecodable payload.
+    let root = Scratch::new("bad-registry");
+    root.write(
+        "factors/dtb3.json",
+        r#"{"fmt":"estate.data","ver":1,"kind":"quant.registry.v1","updatedAt":"2024-01-01T00:00:00Z","data":{}}"#,
+    );
+    let error = build_catalog(&root.path).expect_err("bad registry");
+    assert!(matches!(
+        error,
+        CatalogError::BadEntry { path, .. } if path == "factors/dtb3.json"
+    ));
+
+    // Factors envelope without the days array.
+    let root = Scratch::new("bad-factors");
+    root.write(
+        "factors/ff.json",
+        r#"{"fmt":"estate.data","ver":1,"kind":"quant.factors.v1","updatedAt":"2024-01-01T00:00:00Z","data":{}}"#,
+    );
+    let error = build_catalog(&root.path).expect_err("bad factors");
+    assert!(matches!(error, CatalogError::BadEntry { .. }));
+
+    // Rates envelope without the points array.
+    let root = Scratch::new("bad-rates");
+    root.write(
+        "factors/dgs3mo.json",
+        r#"{"fmt":"estate.data","ver":1,"kind":"quant.rates.v1","updatedAt":"2024-01-01T00:00:00Z","data":{}}"#,
+    );
+    let error = build_catalog(&root.path).expect_err("bad rates");
+    assert!(matches!(error, CatalogError::BadEntry { .. }));
+
+    // Compact date key that is not a civil date.
+    let root = Scratch::new("bad-date");
+    root.write(
+        "factors/ff.json",
+        r#"{"fmt":"estate.data","ver":1,"kind":"quant.factors.v1","updatedAt":"2024-01-01T00:00:00Z","data":{"days":[{"date":20241340}]}}"#,
+    );
+    let error = build_catalog(&root.path).expect_err("bad date");
+    assert!(matches!(
+        error,
+        CatalogError::BadEntry { reason, .. } if reason.contains("bad date key")
+    ));
+}
+
+#[test]
+fn dates_span_is_order_independent_and_tolerates_non_integer_keys() {
+    let root = Scratch::new("date-span");
+    root.write(
+        "factors/ff.json",
+        r#"{"fmt":"estate.data","ver":1,"kind":"quant.factors.v1","updatedAt":"2024-01-01T00:00:00Z","data":{"days":[{"date":20240104},{"date":20240102},{"date":"n/a"}]}}"#,
+    );
+    let catalog = build_catalog(&root.path).expect("catalog");
+    let factors = entry(&catalog, "factors/ff.json");
+    assert_eq!(factors.span.first_ts, Some(D1));
+    assert_eq!(factors.span.last_ts, Some(D3));
+    // Rows count the array length, not the parsable date keys.
+    assert_eq!(factors.span.rows, 3);
+}
+
+#[test]
+fn catalog_parser_rejects_foreign_fmt() {
+    let foreign = r#"{"fmt":"other.data","ver":1,"kind":"quant.catalog.v1","updatedAt":"2024-01-01T00:00:00Z","data":{"root":"/x","entries":[]}}"#;
+    assert!(matches!(
+        catalog_from_envelope_str(foreign),
+        Err(CatalogError::BadEnvelope)
+    ));
+}
