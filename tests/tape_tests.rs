@@ -111,6 +111,24 @@ fn empty_tape_rejected() {
     assert_eq!(Tape::new(meta(), vec![]).unwrap_err(), TapeError::Empty);
 }
 
+#[test]
+fn every_error_variant_displays() {
+    let errors = [
+        TapeError::NonMonotonic { at: 2, prev: 1 },
+        TapeError::OhlcInvariant { at: 3 },
+        TapeError::Gap {
+            from: 4,
+            to: 9,
+            expected_step: 5,
+        },
+        TapeError::Overflow { at: 6 },
+        TapeError::Empty,
+    ];
+    for e in errors {
+        assert!(!e.to_string().is_empty(), "empty display for {e:?}");
+    }
+}
+
 #[cfg(not(target_family = "wasm"))]
 proptest! {
     #![proptest_config(ProptestConfig::with_cases(512))]
