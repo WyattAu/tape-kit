@@ -52,3 +52,24 @@ cargo run --features registry --example registry_tool -- \
 
 `align_window` joins a tape against the registries: factors on the exact
 UTC day, the T-bill rate carried forward from the last observation.
+
+## Dataset catalog (D-07)
+
+The `catalog` feature discovers every dataset under a data root and emits
+the `quant.catalog.v1` estate.data envelope (`docs/data-catalog.json`,
+rendered as `docs/data-catalog.md` for the apex `/data` page). Each entry
+records name, kind (`tape` / `hl` / `registry` / `fixtures`), envelope
+kind, path, span (first/last timestamp, rows), and provenance (source,
+recorded fetch time, SHA-256). Entries are sorted by path, so an
+unchanged root regenerates identical bytes.
+
+`validate` is a gate, not a snapshot: it rebuilds the catalog from disk
+and exits nonzero on any hash, span, kind, missing, unexpected,
+duplicate, or unsorted-entry drift.
+
+```bash
+cargo run --features catalog --example catalog_tool -- \
+  build /fast/quant-data --out docs/data-catalog.json --md docs/data-catalog.md
+cargo run --features catalog --example catalog_tool -- \
+  validate /fast/quant-data docs/data-catalog.json
+```

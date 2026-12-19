@@ -1,0 +1,4505 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "quant.catalog.v1",
+  "updatedAt": "2026-12-10T07:07:45Z",
+  "data": {
+    "root": "/fast/quant-data",
+    "entries": [
+      {
+        "name": "dgs3mo",
+        "kind": "registry",
+        "envelope_kind": "quant.rates.v1",
+        "path": "factors/dgs3mo.json",
+        "span": {
+          "first_ts": 368150400000,
+          "last_ts": 1796688000000,
+          "rows": 11316
+        },
+        "provenance": {
+          "fetched_at": "2026-12-10T07:07:45Z",
+          "sha256": "600aebb648fb493b3fe09d294d271693970febb3d5e6c6756f297817e425b83c"
+        }
+      },
+      {
+        "name": "ff-daily",
+        "kind": "registry",
+        "envelope_kind": "quant.factors.v1",
+        "path": "factors/ff-daily.json",
+        "span": {
+          "first_ts": -1372896000000,
+          "last_ts": 1793318400000,
+          "rows": 26360
+        },
+        "provenance": {
+          "fetched_at": "2026-12-10T07:07:45Z",
+          "sha256": "3b2f8e05bd39c728fc17e58e7bae7e9dc56aef1a22bc8ff5588f2dc6175feb7c"
+        }
+      },
+      {
+        "name": "0G-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/0G-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "99149e880f3a6bce1085b006797a5203119a6d98d8eed9ab4d03ba21417661b6"
+        }
+      },
+      {
+        "name": "2Z-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/2Z-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "c51554c0db21b2e08a19f1f7c79f46bc365965b4c7648d41e4adc92045263de1"
+        }
+      },
+      {
+        "name": "AAVE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/AAVE-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0fb310ad7336a07117a3ecf9ddf4fd892dc179fbe22d30e3eaf4e2feef833385"
+        }
+      },
+      {
+        "name": "ACE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ACE-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "e2f2a1ea30a7ff96e0f53a005d5dee644928b990b0138795373c36f26ebab1f0"
+        }
+      },
+      {
+        "name": "ADA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ADA-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "d0852af60ad100977ae6b92aeb81dd6f76690ad6c9fe281b98caf0760f39c945"
+        }
+      },
+      {
+        "name": "AERO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/AERO-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6082fd3d86d75276d6730568a6cd9d5a50c2aee2e7b3811edcfc15c1ad830ea2"
+        }
+      },
+      {
+        "name": "AIXBT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/AIXBT-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "c058e47772330910485dedb71f60b50a5660bde1dcbf45886dd3b28f5458330f"
+        }
+      },
+      {
+        "name": "ALGO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ALGO-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f0a3edbcc15b07c330f8c393057cef1571192fae1de2768bfd31a0d770765a79"
+        }
+      },
+      {
+        "name": "ALT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ALT-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9f3f93c046da2d60fb4c433e60328b0ca4ced027718ac05124c173bf88f4555e"
+        }
+      },
+      {
+        "name": "ANIME-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ANIME-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f5f7ecb95d9a939717359a8af0ca442393019ebf22b908da28586f58583d6fe9"
+        }
+      },
+      {
+        "name": "APE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/APE-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6f8e56b79b1ce8e23f4579080184417562b511ff09aa6cdbe8a109ff6c6e2dd9"
+        }
+      },
+      {
+        "name": "APEX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/APEX-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9d19f5f68610d30499b35ea7a149bae3d91d5b215071e02df4653386467c0aa9"
+        }
+      },
+      {
+        "name": "APT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/APT-1h.json",
+        "span": {
+          "first_ts": 1794265200000,
+          "last_ts": 1796857200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9e6bdbfed2276b33b379a1e918413057e2b40d167978e32b0370ab3217dce3c5"
+        }
+      },
+      {
+        "name": "AR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/AR-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "5fd3797bad0ec40794699afdef6530c4a5398e9e724d42d3171ce7e16fdd2a18"
+        }
+      },
+      {
+        "name": "ARB-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ARB-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "4ed62e72997876ef2235e182f8854324d23382a22af6c4ede7a571282f41165c"
+        }
+      },
+      {
+        "name": "ASTER-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ASTER-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6425fbc0b89a537f5818fb83297a1b490db368a60e03d930f639fd5ac247b0d7"
+        }
+      },
+      {
+        "name": "ATOM-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ATOM-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b74f5afb820f2a8fb2899f7c3bc17ab05c2c2e36902fe6dedeae21eab936b674"
+        }
+      },
+      {
+        "name": "AVAX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/AVAX-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "dc9d4c684ecce1bada6375547b1cba391b793289b7a65fbbd27e314633eca2ef"
+        }
+      },
+      {
+        "name": "AVNT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/AVNT-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "312e51f251dabb78a82c0314302413f92f114c0cb47a5e44fbd9cf968a93810c"
+        }
+      },
+      {
+        "name": "AXS-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/AXS-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "ad58f560612109764f7bd3ec26997d9986d4d30ad9953c2d484ea93cb4cc3e18"
+        }
+      },
+      {
+        "name": "AZTEC-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/AZTEC-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "062e495444284141c4002e6eaa95052a2940cab6b8b51a40c1fa6e6cb6d590e2"
+        }
+      },
+      {
+        "name": "BABY-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BABY-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "d5d9eccf0f4ca14ae0769c0616823631c03d0048439673bf45444a4f6c03ecf9"
+        }
+      },
+      {
+        "name": "BANANA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BANANA-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "a022b4e2726b05e3b17f851cffa4eb4812230bdb673edf173336204cf07dac7a"
+        }
+      },
+      {
+        "name": "BCH-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BCH-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "1b07d40b24d3f4ab773cfbe8d72c743320f132f96ea5d0600c74f6fabcc75b74"
+        }
+      },
+      {
+        "name": "BERA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BERA-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "fb73df4b3e02ce834686b649e8a7001000f4611607d14b8c9c720f99fddc1e7e"
+        }
+      },
+      {
+        "name": "BIGTIME-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BIGTIME-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "3547843c5219e76ec3e63ceeaeacd8ffd3225e5c7b1f7eb557dea9c6b800c915"
+        }
+      },
+      {
+        "name": "BIO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BIO-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "be7bebf9bb7e927af6baeef58bc1b4eed38885d6d0d4b55e2d34f5bdb944452f"
+        }
+      },
+      {
+        "name": "BLUR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BLUR-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "e40b51af96f35b4daba5a679e0e4cb38f43e5823832a848708ad2e345f2e3144"
+        }
+      },
+      {
+        "name": "BNB-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BNB-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "44faf9a2a40507294f168d099969e79c10b37f4d1e6d43f8ec662b8b58bec4eb"
+        }
+      },
+      {
+        "name": "BOME-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BOME-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "186560b57dd8583683371f7aa94848912e4a17adf62a08873646aae350f30612"
+        }
+      },
+      {
+        "name": "BRETT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BRETT-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9b5ca7dfa79065c421cca320dc71fc3712ef96a4cf13fbe1a4e4561b55c4c859"
+        }
+      },
+      {
+        "name": "BSV-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BSV-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b4e9bab2fe6fa8d6fa5fb3ced244ad7d661e621d18b7fbac6c4b26e7b37b6ea8"
+        }
+      },
+      {
+        "name": "BTC-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/BTC-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8961b2a3e689ea33b685e3f792af6b8ac70d7e88a9838844dda3aa3ab4a58a9b"
+        }
+      },
+      {
+        "name": "CAKE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/CAKE-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "bda2dabc2e310d78e259ea553071c63670cb3c228911ec14ff3bb8562a383394"
+        }
+      },
+      {
+        "name": "CASHCAT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/CASHCAT-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "22ebfcd33b6106d22daba4b1040134697bdc16994f6542208c438da9e532d012"
+        }
+      },
+      {
+        "name": "CC-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/CC-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "bdbf8e94872bb2eb2767ebc3e8267ee2063cc8e37789743a4ebd304dd2a98ee3"
+        }
+      },
+      {
+        "name": "CELO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/CELO-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6175275a3a4071391a0bd28e348a992c01d5e82861c3fb071b4fa6c01d6472ba"
+        }
+      },
+      {
+        "name": "CFX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/CFX-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "7f5d79286428d3f143a0115eb4b13cd09637a69b5c18afdb02092edc9115adbc"
+        }
+      },
+      {
+        "name": "CHIP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/CHIP-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "eecf8f1e02a46b92877ec2597fc015373751c58c2a4327f8b30c44c80acb733f"
+        }
+      },
+      {
+        "name": "COMP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/COMP-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "de04efa3e69467176bfec51d7cef3b3ecf9a0080512e0bfe6c9b72d2fa397754"
+        }
+      },
+      {
+        "name": "CRV-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/CRV-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "1c9c80dd6b0d2f74aaa8ed4a007341e2a9be9238c648174a69669edbefa34376"
+        }
+      },
+      {
+        "name": "DASH-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/DASH-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b8f8b395764487921dbfc97e6e92ce7e2dd1ed313787dc2acb83e22380f76626"
+        }
+      },
+      {
+        "name": "DOGE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/DOGE-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b26eaa6352b89b9861526f5cd00ee4924371535f4a10163946826e5996a2fc88"
+        }
+      },
+      {
+        "name": "DOT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/DOT-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6e61db9f51d9523f7e9f685fa2cc215f570a139d8b314a2b210b9ea28d98a4b2"
+        }
+      },
+      {
+        "name": "DYDX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/DYDX-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "70ac20e68336411cb747fa2a60a0041e78403dc41eb4ade51a7f95dad642f679"
+        }
+      },
+      {
+        "name": "DYM-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/DYM-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "c2185aa2ab3b9a074733d15f06bfbf29b63cea09995e0c24c970d64ad019b840"
+        }
+      },
+      {
+        "name": "EIGEN-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/EIGEN-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b42d82ab1d7441173e3b252c1480e7c937de2301408be0c8d49e863944e5c854"
+        }
+      },
+      {
+        "name": "ENA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ENA-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "d55a9ce2d3f3e96652fe290b1e112ed9d5979a32550bccf60f2861b7733a92f4"
+        }
+      },
+      {
+        "name": "ENS-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ENS-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8cc394aca9bd23d538971c325df5f95724c1f23c1f132d912400b9fd73d40361"
+        }
+      },
+      {
+        "name": "ETC-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ETC-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "bf080272650dc9fd9e8b46cd3e2e76c1e8a0e16f3c6e752fd9bf06fd29324b60"
+        }
+      },
+      {
+        "name": "ETH-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ETH-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6b2b7b8c080e60c9d79271b41216b7c66b496a0618e5ad0891152d3e93ea5b6c"
+        }
+      },
+      {
+        "name": "ETHFI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ETHFI-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "5b95d5c8c31904c7e4957fc4cedc8cff0c5cc29e233e8a8c7b8e01a71bd6897a"
+        }
+      },
+      {
+        "name": "FARTCOIN-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/FARTCOIN-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "eeded955068249ebe3629ba05dc1206402fed0824e68b90f043c9f2601189f14"
+        }
+      },
+      {
+        "name": "FET-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/FET-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f4962d5ee89d41677670aab657fb2ea3ff278b0aa4f82d03f46b15ee5ce39c60"
+        }
+      },
+      {
+        "name": "FIL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/FIL-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "11701fcbc94320188e095ea1e86732d7ef59467e7a52932b3eb5d91aab6723df"
+        }
+      },
+      {
+        "name": "FOGO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/FOGO-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "36626f5dd4f0bdb444720cba8ca51b237e818b04da013a6c2e3726dba683ef48"
+        }
+      },
+      {
+        "name": "GALA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/GALA-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "db963a70a4b2e91dc21cb67f0bf6335510c49188791f4b2951158fb98d3a97bd"
+        }
+      },
+      {
+        "name": "GAS-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/GAS-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6d74012d00349dea0c27de6acc3c006dc55cd200d43dea0c2e9291d7e41b70cf"
+        }
+      },
+      {
+        "name": "GMT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/GMT-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "02dfddd4b157942139d74e8d92f62dd768748ef1e92752072ce946af08e71c1f"
+        }
+      },
+      {
+        "name": "GMX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/GMX-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "5095aba866ee7578c23318f9e16cc6cc7e5a330eb5706c2bb1a5e70014471d55"
+        }
+      },
+      {
+        "name": "GOAT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/GOAT-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "283f9c3a58221d3070a9fb1331992fdb91216cdbbcb1fa29818097441ba2e304"
+        }
+      },
+      {
+        "name": "GRAM-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/GRAM-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "742a4bed1edb4fb3349a34dfbc2d793c96ba8f84a0b72c339fe4340a2719f81e"
+        }
+      },
+      {
+        "name": "GRASS-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/GRASS-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "29985aac133723ee2ef019e1ab3ec6bfbe82a3a3856d44ca8ad7b26cd7b155ba"
+        }
+      },
+      {
+        "name": "GRIFFAIN-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/GRIFFAIN-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "fe6950852b90151d7454a46caa95abf01042c61cfad0bc28a0b89dd499ceb076"
+        }
+      },
+      {
+        "name": "HBAR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/HBAR-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "a543405fd222bc6da10c85de5960f88d2c4eb419a052fd2af58d8d1933e94944"
+        }
+      },
+      {
+        "name": "HEMI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/HEMI-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "ec7d6bc936cdf176360761ab47c2f78c46db690e85543a8417e9fa5e9b497c90"
+        }
+      },
+      {
+        "name": "HMSTR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/HMSTR-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "79d99698e59949053f8bf3a9042414437e534f9b3bc957eeb7c7d2f4cb2deaeb"
+        }
+      },
+      {
+        "name": "HYPE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/HYPE-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8acebbceccbdd589d89822bd80d7516da4aaf698f51fcb32f247d75923a73553"
+        }
+      },
+      {
+        "name": "HYPER-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/HYPER-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "a747eeadf53727dac465152d373fcedb54d259f815d5bacfc298575eaa0d002d"
+        }
+      },
+      {
+        "name": "ICP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ICP-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "5f7a08c6e35d9a38b38d0a01f76fbcf110f2dab2786124945fe0633b41c34311"
+        }
+      },
+      {
+        "name": "IMX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/IMX-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "2db1318e641c60bce71f8d6dcbb52c5b622de0af823faeab89745531099fc2dc"
+        }
+      },
+      {
+        "name": "INIT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/INIT-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0b4b8f18fb773fc7673aa8fff06a4bb7a94237531570e6e0c64222a32d802efb"
+        }
+      },
+      {
+        "name": "INJ-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/INJ-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "7490bdd7d2b66c78af627325167e00b55aedfd1d50bb6f8a69d2fce518a2b74e"
+        }
+      },
+      {
+        "name": "IO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/IO-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "056b6da52d38e302ffcf46679712b7fecd4a79b8de3c6de8d7c02e461f3f8108"
+        }
+      },
+      {
+        "name": "IOTA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/IOTA-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "7d229f6766f5d8036abd08008ccd7434e1701f90a1dfa4adfe1015d6fd2bdfa4"
+        }
+      },
+      {
+        "name": "JTO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/JTO-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "d3e219086a06172af8ab3cf090ef3812892b5fae181b36d15fa04bc53fa4a104"
+        }
+      },
+      {
+        "name": "JUP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/JUP-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f056e70a6ec571b64a96994c47d8256ca4de7fcef39dfe2060488c372f5ba562"
+        }
+      },
+      {
+        "name": "KAITO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/KAITO-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "a98e673d43e1495985fd5635205a7f8d2c7f13a771f9c06fa010a9d73daaa596"
+        }
+      },
+      {
+        "name": "KAS-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/KAS-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8a5c52e38c2db8e834175c97d9aeb394e9bb319436fae8ce50bb23e35a839e95"
+        }
+      },
+      {
+        "name": "LAYER-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/LAYER-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "2a0010de3c5f6048fd5bd24d2644a8fe818d43fae3096e1dc228c355fac532cb"
+        }
+      },
+      {
+        "name": "LDO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/LDO-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b7332d44a3753243aac8b57a9ad14c9035db76cd541d3710e15400fce53fd00d"
+        }
+      },
+      {
+        "name": "LINEA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/LINEA-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "3ecb50280e7b518b66bde6b73f838a844304504caa5f1161b5151a251a2102a7"
+        }
+      },
+      {
+        "name": "LINK-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/LINK-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "bdb43eaa466ec020ded8a97bc311501a1ff36e208a4284fea617065cb03ec2b1"
+        }
+      },
+      {
+        "name": "LIT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/LIT-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "c80c5fcc6d13f81c24287f3d788dafdcf98994c6fbf90fd13db55492610d964f"
+        }
+      },
+      {
+        "name": "LTC-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/LTC-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "38eae7608d4935dcd2e0cbc75e0c423721f04b1ffbc60118d0fe48bd5661d82d"
+        }
+      },
+      {
+        "name": "MANTA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MANTA-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "d40337daa9be1b449739851c49ee76ae45b9b2fe23130f4900e34cf8b0ec20c0"
+        }
+      },
+      {
+        "name": "ME-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ME-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b99092eb92416a2c62e1b441f3f97db077a218f4670450c72dd6c05e73af20c2"
+        }
+      },
+      {
+        "name": "MEGA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MEGA-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "5b9b8561c0eb7c4178d3c012311558e48a70cb32b0a686472eea75c92b0416a1"
+        }
+      },
+      {
+        "name": "MELANIA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MELANIA-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "39da7e29e658df6ffdce0b289524931bb0e6dee96a59a3e071229741ecc660ea"
+        }
+      },
+      {
+        "name": "MEME-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MEME-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0c7c52ef7ad6874c55a680cf90380b9074b216cbd754596c527dca5fc9b71296"
+        }
+      },
+      {
+        "name": "MERL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MERL-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8fd03a40026009fd9f4ee29d98ff467cb7a6a4fa374ce06956cd73eaef38f0c9"
+        }
+      },
+      {
+        "name": "MET-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MET-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "2cfb79da1f2deaa903f9b72d00b9fd18f90e25c6a6a8c223fef111bbd37e19fc"
+        }
+      },
+      {
+        "name": "MINA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MINA-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b99ff5fcef791fcc6bea90bdd32b8442c348e4961503e9b6d7b6aaa845dad0f0"
+        }
+      },
+      {
+        "name": "MNT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MNT-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "d0c2353321b1112fbe224c631461fd9c5f3254ac9d6029b66e8fb644f0b55750"
+        }
+      },
+      {
+        "name": "MON-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MON-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "76cc406e2efb6d59c8384fc91b922f1780a85a476e4daf611d699e40c5f7f14e"
+        }
+      },
+      {
+        "name": "MOODENG-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MOODENG-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9e65e7d27868757dc4a750eec596184351fe27a5d3304bde21ff40cd2ae675d1"
+        }
+      },
+      {
+        "name": "MORPHO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MORPHO-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "cd118feae8abfb6ca24ac4f3435f5b611ab8b9a16bd759a2807670abd3097a10"
+        }
+      },
+      {
+        "name": "MOVE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/MOVE-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "11dfec2fd03a63f11d6c4807215ede86041de2839fdbd5b2f56f9677dfe6790e"
+        }
+      },
+      {
+        "name": "NEAR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/NEAR-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "fdb67b1f03f26426bc638c124a9602e6179e63a26cf1dd23a51db1db03d27cb1"
+        }
+      },
+      {
+        "name": "NEO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/NEO-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "56786ade236441261396576314f3d14c1aa2ad81cd3ac19df8cc756b4cc0fe8a"
+        }
+      },
+      {
+        "name": "NIL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/NIL-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6395a18d8da869607e4769d8617f2d5d5aea52752a6fe67328b1e4dfe0c229e5"
+        }
+      },
+      {
+        "name": "NOT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/NOT-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f5309d68dde57c0926dc470f0fa4d1c8a13b11dcfd4fd0b7843db36d19ec14e7"
+        }
+      },
+      {
+        "name": "NXPC-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/NXPC-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "d54f86f158ad78d2b529f57bf96fbfd4b565f44d5cc5b5a914e736fd97785e4e"
+        }
+      },
+      {
+        "name": "ONDO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ONDO-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "32243fd2bb67de1ead8ddb12db67d05de08cd1d6a53be458d7d0dfe72e90a3e5"
+        }
+      },
+      {
+        "name": "OP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/OP-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "dd5f25e7fde1de53667544671bd6895d398578e3fdaad48758ba71f60f8255c9"
+        }
+      },
+      {
+        "name": "ORDI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ORDI-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "ab7de24469924ee99f0a1a6151da8f9696ccbb1804106e4e40f41088dfa81778"
+        }
+      },
+      {
+        "name": "PAXG-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PAXG-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "5dcece5bd8a4d7946d2a4f88f76434a5b3a1cd5846ecf0967434473daa876f8c"
+        }
+      },
+      {
+        "name": "PENDLE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PENDLE-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "92583a433585418bad71e79d6ff9515ed8c8b02083314cea4a138a63038cc608"
+        }
+      },
+      {
+        "name": "PENGU-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PENGU-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "375060f7e890f37ee8e3857eb5fc05f3d68fbee94148e64bdb0d51013c31167f"
+        }
+      },
+      {
+        "name": "PEOPLE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PEOPLE-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "74494bea9c7dd24647eb641f7481b552c80b2a944d71aeccde9f209750b1f205"
+        }
+      },
+      {
+        "name": "PNUT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PNUT-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "3bf5a92d554eea89c84b7321b47e80392a9ca8b7ef8a1cd57613e6368f9ce614"
+        }
+      },
+      {
+        "name": "POL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/POL-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "e8c0c4ddfdc9abdd52c3952e7b06badba620b1a5626c957ac2006b6ed947cfe0"
+        }
+      },
+      {
+        "name": "POLYX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/POLYX-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "50aee7e169a8dec21aabf93da4b5e1694c39277a2d87f5d23b031b0afb8257e1"
+        }
+      },
+      {
+        "name": "PONS-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PONS-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "ca281105e6e167c86ec42ac5c0b3f3765f415a0449c932be4ed2fd88e2201d86"
+        }
+      },
+      {
+        "name": "POPCAT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/POPCAT-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8ded5a054c2d5b26c3e774bdf7fd145b4e52a564400ec55ce40636e90569cdf5"
+        }
+      },
+      {
+        "name": "PROVE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PROVE-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0aefdd1f59844bd6d6dee84df8936306a6597a1f534d48c83e46ac1bbe490af6"
+        }
+      },
+      {
+        "name": "PUMP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PUMP-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "edd5dea991bfe421cd87543cc2c3cd06a8dfd33de4d034f1e7830e659119dd5e"
+        }
+      },
+      {
+        "name": "PURR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PURR-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9695fcaa36ca3507572a5427aa79a8bd95cea64cf6c324c7fe034f4ee8f19b74"
+        }
+      },
+      {
+        "name": "PYTH-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/PYTH-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9a76e025be1a4012883b22a8584fec30a9ad84f529659bc1b8d057ce6977af2a"
+        }
+      },
+      {
+        "name": "RENDER-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/RENDER-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0027b6269fce02d5c887acd61094fff2f272f52b3d9cbb3216e32c4b49ef99bf"
+        }
+      },
+      {
+        "name": "RESOLV-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/RESOLV-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "26b1d009048ef9c33a3cabf64c490de644e8dc680688d5f678b02ded50bf9211"
+        }
+      },
+      {
+        "name": "REZ-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/REZ-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "4ebfd4799a29c2d2bf53036c447cb996dc658192072410a651db0c24c6fa3b31"
+        }
+      },
+      {
+        "name": "RSR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/RSR-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "cf428bf36ee98e30c0246e34716533a9d39f02fbb63b469ec95506eab19c498a"
+        }
+      },
+      {
+        "name": "RUNE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/RUNE-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9ff011211a8d13c074717023dcbef9b21e4b78f73f3ef0110dee3de1a75bdf18"
+        }
+      },
+      {
+        "name": "S-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/S-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "142fa4ee3cdc3275d519559645d59787f0b9b85b6a54700b69b8add16240fdad"
+        }
+      },
+      {
+        "name": "SAGA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SAGA-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796680800000,
+          "rows": 720
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "ae81c5a979858a806223a5cb7092dbabb0c0a3cbd126620fc1af53ae7c1e5f99"
+        }
+      },
+      {
+        "name": "SAND-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SAND-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "44815cd649139f4e0f0bd0ebdcb33f2c9506b6e23ddfb8ed97dfae0fc24287c4"
+        }
+      },
+      {
+        "name": "SEI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SEI-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "d4d7f964fdb3ddfb2d671e6cd1d6c9308b7829216a3f21644b405b04f9e6886b"
+        }
+      },
+      {
+        "name": "SKR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SKR-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8d40968e158d52f3dc60c8204a083dba2edd1dffb2b1c05545912cc54ee19b1c"
+        }
+      },
+      {
+        "name": "SKY-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SKY-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0342a206704ef51d82b482235f7a0408393b3d66e673c7d5c68cb5037f6edebe"
+        }
+      },
+      {
+        "name": "SNX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SNX-1h.json",
+        "span": {
+          "first_ts": 1794297600000,
+          "last_ts": 1796889600000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8ae214b220ba1aced7777098628cc91dc02a8e2a144f85ddcafbba8081efe0bc"
+        }
+      },
+      {
+        "name": "SOL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SOL-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "c8a5af12eefa59f6638631dde5b70aa88f7b651303777108dc92916b8edbbb40"
+        }
+      },
+      {
+        "name": "SOPH-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SOPH-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "4cdad7ca6cc26fac94279946d64a2aa9f0974193d8512faa2e64e801e2dd145f"
+        }
+      },
+      {
+        "name": "SPX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SPX-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "9fd8c236fea798d270e2bc37ac063a30dd398aa73d4c2ba122867044fa1b6a66"
+        }
+      },
+      {
+        "name": "STABLE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/STABLE-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "e7b61b64eed4de8fcb54a32c253b59b58d4744423ff79a91abb76803cf2c3cd6"
+        }
+      },
+      {
+        "name": "STBL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/STBL-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "db156e2dd48547a53e9ee69eed8a02b26d9dcc8e773badabdd40e38413a00fe5"
+        }
+      },
+      {
+        "name": "STRK-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/STRK-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "28f14e71247b24a059057284d9d34422f54d2a5128f6faf871cb1222e6d0cab9"
+        }
+      },
+      {
+        "name": "STX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/STX-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8c26891eb52578f373a6427f6acc009cd4fbd85b33c2258a946465a093d0a724"
+        }
+      },
+      {
+        "name": "SUI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SUI-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "e048df19bef7a65cef1a3595edf9ef0fcefce49cb3b18954d3139239a290bd3c"
+        }
+      },
+      {
+        "name": "SUPER-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SUPER-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796889600000,
+          "rows": 720
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "20982030dbcdee29c9f5726b6a50396cc12c04b3a4af67da178004f5d1e46e40"
+        }
+      },
+      {
+        "name": "SUSHI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SUSHI-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b1cf893e2f6bcaca66858512f6a73a3e38b99ed33b9f7673c5140bf576178e33"
+        }
+      },
+      {
+        "name": "SYRUP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/SYRUP-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "a07667ca6850ee2e8109d69c8cddfd6b1aa5af61c291dd5a6b60c0e10483cfc9"
+        }
+      },
+      {
+        "name": "TAO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/TAO-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "78245f0d9c7d55b9a8ee2ec8242c0c5fe68e59ef73570b781ab767632b4a900b"
+        }
+      },
+      {
+        "name": "TIA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/TIA-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "8d7f194d633d702b8fe73c5db0f98c30c814a4e66d000042149d717ecb945664"
+        }
+      },
+      {
+        "name": "TNSR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/TNSR-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "319c40a66d668cd732a8e92394449c3e3d2688ce48d99dfba473e320b4b544a3"
+        }
+      },
+      {
+        "name": "TRB-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/TRB-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "7133bf2febc14c3def8d21eac4056cdef0bd95f8c09a5ee813038de99df142c9"
+        }
+      },
+      {
+        "name": "TRUMP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/TRUMP-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0f3dcc5f234a05851aa86ed93e66e470b1ed8bc81452f7781ab0f20d865e655a"
+        }
+      },
+      {
+        "name": "TRX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/TRX-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f43475e4ead15e65f448230f47a2e297d3cc01e71484a4833a74e52ed05399b0"
+        }
+      },
+      {
+        "name": "TURBO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/TURBO-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "86bf539a6981542b64db422d83e898e459844f1c278d39f1d587084c424fd5da"
+        }
+      },
+      {
+        "name": "UMA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/UMA-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "de4e56e07221954374fec2acc1d68dba1f20e574a574ed90991f8b85162c1213"
+        }
+      },
+      {
+        "name": "UNI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/UNI-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "54861e3882d2ff946fa2a7845cbe62ac1cde071e699a9665bc6deeaeaca2efda"
+        }
+      },
+      {
+        "name": "USELESS-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/USELESS-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "7c096ec03a3708448e7bd85bd4760420e0731f4b1697cf1eaa6fc4cf679044b5"
+        }
+      },
+      {
+        "name": "USUAL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/USUAL-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "c57a01498d19319e58a2dd078783fc850ee7af40ef1860010dffeb26b49ebab1"
+        }
+      },
+      {
+        "name": "VIRTUAL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/VIRTUAL-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "911a822c9c9deee79571391a4700e3cbe67f32490d54f9523d6f9dbded0e0df2"
+        }
+      },
+      {
+        "name": "VVV-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/VVV-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "a98e1e61b65118af74b5f3f2bf5bcd14c79f5e03d29238742cb6599e6609c79f"
+        }
+      },
+      {
+        "name": "W-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/W-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "3e1c67a07f935fac053aaa597f782ec3144ecf9d7e4d006aad3cd97e2b12590a"
+        }
+      },
+      {
+        "name": "WCT-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/WCT-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "469dd5cb914fe9cfaaa74a723dcbd265ba95e28c8591986484b87a990a71879c"
+        }
+      },
+      {
+        "name": "WIF-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/WIF-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "29e5b15e6904e280cabe38f95f85462c84f979f7dcbe00450712eabe8c03b9f1"
+        }
+      },
+      {
+        "name": "WLD-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/WLD-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "6d38594f158d96430ae562f007ea3b615a26ee0c8d44a519222a922c461ab531"
+        }
+      },
+      {
+        "name": "WLFI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/WLFI-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "07685dee230e0a29e770c5c3eaaf22b39a9501470cf2098b0feff63f057be0c7"
+        }
+      },
+      {
+        "name": "XAI-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/XAI-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "99131e2d25d4f9be42e00f3643ab68bc92b95659fc25058234c7c03bcbe77273"
+        }
+      },
+      {
+        "name": "XLM-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/XLM-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "12c451f8c42201e4cd05efa83b73ebf5c9dfc5ef13cbbd111a07db9823d64e56"
+        }
+      },
+      {
+        "name": "XMR-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/XMR-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b59cbf5338d70305f009f0035b90e3d377d91f1e0ca29e1cf880376cebfd1796"
+        }
+      },
+      {
+        "name": "XPL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/XPL-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0159cdadfa7e487177433e58abd742934b8d9bf2d7af0957260ae33820c85bb7"
+        }
+      },
+      {
+        "name": "XRP-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/XRP-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "987f13b94d47478036b3ccf0550b98b93972a10ca695a0bd6ce698084d38be4e"
+        }
+      },
+      {
+        "name": "XTEN-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/XTEN-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "ee19f4015b52612056cb991f92a95d4f3e75d32f1bd209e94067f0ab37ee2d50"
+        }
+      },
+      {
+        "name": "YGG-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/YGG-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "76ed93b23145f85b427a14f74a5ade238c12c083bed99689b3957e40457ba901"
+        }
+      },
+      {
+        "name": "ZEC-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ZEC-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "2d60c5606ec0ca44954181520812a7f98958c063ecd1b259a53c974e7e3ffd7b"
+        }
+      },
+      {
+        "name": "ZEN-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ZEN-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "ac4cf03651e3fad627c3d02a42d1eedab622798a8402609c76355c3b20ac36ec"
+        }
+      },
+      {
+        "name": "ZETA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ZETA-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f48319fbde243f2cd29c4707b292d4ac7676d359f64e078fa670d3e7f6667f56"
+        }
+      },
+      {
+        "name": "ZK-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ZK-1h.json",
+        "span": {
+          "first_ts": 1794301200000,
+          "last_ts": 1796893200000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "356df68bc15d22d7ac0a2a0996bb0a52c54b4e19a385b0bb2faf4af33d709325"
+        }
+      },
+      {
+        "name": "ZORA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ZORA-1h.json",
+        "span": {
+          "first_ts": 1794092400000,
+          "last_ts": 1796684400000,
+          "rows": 721
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0c5c7eccca7abf87d67764f63e3240548e66d926a3e5c3be36744200eb6354c4"
+        }
+      },
+      {
+        "name": "ZRO-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/ZRO-1h.json",
+        "span": {
+          "first_ts": 1796202000000,
+          "last_ts": 1796893200000,
+          "rows": 193
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "3c82205f289f9b36d6047b37e226808720bbc9aa13133d839998eab14375d2f2"
+        }
+      },
+      {
+        "name": "kPEPE-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/kPEPE-1h.json",
+        "span": {
+          "first_ts": 1778014800000,
+          "last_ts": 1794456000000,
+          "rows": 4568
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "7d2096a68c793882303019e44217bef5866b54f16e778fa46aad6785e64cd81a"
+        }
+      },
+      {
+        "name": "xyz_AMD-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_AMD-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "426aaa4a4d8699c40272cb9998ef3cedae00ac3f4f138c2d7530edd208232132"
+        }
+      },
+      {
+        "name": "xyz_BRENTOIL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_BRENTOIL-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0610d3a0b276a79650a23bfe06391d5d8a123f6f57119ae69d9df15c2d739910"
+        }
+      },
+      {
+        "name": "xyz_CL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_CL-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "4878bbe746853f4c13c81dbb7582037f54f197410225afb1d209b7149f7a2859"
+        }
+      },
+      {
+        "name": "xyz_CRWV-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_CRWV-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "691907cc2fd070d1adc3f49e50921c06cef7fe42fb148e87a220f8571c5363fe"
+        }
+      },
+      {
+        "name": "xyz_DRAM-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_DRAM-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "1d79eade8d3f1ce8ac36f56c9ad66ed7dd1757756b88b3fa9228f653a8776032"
+        }
+      },
+      {
+        "name": "xyz_GOLD-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_GOLD-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "05143f1f4166fcf6183675a4926c6772d49183e811e523c7ca323772466e54cb"
+        }
+      },
+      {
+        "name": "xyz_GOOGL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_GOOGL-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "4421bca8a2eab9943bf8c218b5617f6d92f0af806e8b9b394789f5beb85bc06f"
+        }
+      },
+      {
+        "name": "xyz_KORU-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_KORU-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f89615edff8fdb3fbee3d328f3666110d4444ec2016c5682a86fe087f18a6154"
+        }
+      },
+      {
+        "name": "xyz_MU-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_MU-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "68ecbf2d3e464681393994c2a8e7e5179a900e49d3035776432ca721f90b84e7"
+        }
+      },
+      {
+        "name": "xyz_NBIS-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_NBIS-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "32ab39b353fca062126ff65994ced3e0830c1334c4a495e01104dfc3d8b5de07"
+        }
+      },
+      {
+        "name": "xyz_NVDA-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_NVDA-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "c6960723b6d0cda6a69ea71d5d08dcda5c229630b0b58e1dcab3e645d2b7dd32"
+        }
+      },
+      {
+        "name": "xyz_SILVER-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_SILVER-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "5ae40369ead7063da1e2ade62736fc9177446bf945dd967910feaed474a69655"
+        }
+      },
+      {
+        "name": "xyz_SKHX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_SKHX-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "f084ec4bb9e9acb6e2d29c5662d8fd3022a30a8ed06683b3e9a6133e2581a79b"
+        }
+      },
+      {
+        "name": "xyz_SKHY-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_SKHY-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "01be55bd1c7045ee60a81d7de47a19f9d562a6612d80090fe68c33b3d1133147"
+        }
+      },
+      {
+        "name": "xyz_SMSN-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_SMSN-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "01adc6343c7fd070b095df37b23b8d4aa2d52f1048520b21de598ef1acf65459"
+        }
+      },
+      {
+        "name": "xyz_SNDK-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_SNDK-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "3a606467fdd717879f09cc1567cfe1457d6c1f76a2cf273cdc120b6c96c94962"
+        }
+      },
+      {
+        "name": "xyz_SOXL-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_SOXL-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "b4f094baa2f9c4f76f6f9d9500e1c75eb8d19ae8e175c8118fe4c556a8336671"
+        }
+      },
+      {
+        "name": "xyz_SP500-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_SP500-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "10488133ead9ba87f39b5125055f6a2266df48cfda20858809344fcb2809d5a3"
+        }
+      },
+      {
+        "name": "xyz_SPCX-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_SPCX-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "00df3917425e19c2be33330a66e1fce6234a363041a7a577ae9198056a2d2e95"
+        }
+      },
+      {
+        "name": "xyz_XYZ100-1h",
+        "kind": "hl",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes-hl/xyz_XYZ100-1h.json",
+        "span": {
+          "first_ts": 1786716000000,
+          "last_ts": 1794492000000,
+          "rows": 2161
+        },
+        "provenance": {
+          "source": "ingest:hl",
+          "fetched_at": "2026-12-10T00:00:00Z",
+          "sha256": "0d523d1915d3db96a6de5841f8429093ff7c26078ef8b0083cbffb996a0be508"
+        }
+      },
+      {
+        "name": "AGG-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/AGG-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:08Z",
+          "sha256": "15693cdd5fc416f977ce0bed6ed2050bf7563467929d079c98bc216207a0fcad"
+        }
+      },
+      {
+        "name": "ARKK-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/ARKK-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:29Z",
+          "sha256": "2a7dde6d59ced96bc406d45a86ed74b6c8b57e4036b15834a8374364f37395b4"
+        }
+      },
+      {
+        "name": "BND-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/BND-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:08Z",
+          "sha256": "e892fbefb11d5f868b8f70cb738413cf7089486c2fe6193f3cca503e07564b91"
+        }
+      },
+      {
+        "name": "BNDX-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/BNDX-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:46Z",
+          "sha256": "687d83110899cda0552e2ad44c4deb5b57e29a5f93410daea47a8274485e52d7"
+        }
+      },
+      {
+        "name": "DGRW-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/DGRW-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:10Z",
+          "sha256": "4f35fdf0417753d0b9132c24ab8044e885c53c582a6914c0a420cbb0eb4e3183"
+        }
+      },
+      {
+        "name": "DIA-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/DIA-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:35Z",
+          "sha256": "6bf74fa7c1feea45efc7613ef16eb572a86b8246737e4391988cee336452c87b"
+        }
+      },
+      {
+        "name": "EEM-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EEM-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:15Z",
+          "sha256": "0ca6d6d2d0de8651b19a266bfb9155fc947b9adeef06a32da786f4eef9fc12f9"
+        }
+      },
+      {
+        "name": "EFA-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EFA-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:14Z",
+          "sha256": "41e852ccab68c1c402f01a1cf73cf5ea417fb73e6293373e3adc0aa6274c9dec"
+        }
+      },
+      {
+        "name": "EFG-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EFG-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:14Z",
+          "sha256": "c7859e86f64df63a3c6ba9d08f3c36e8f0c0badf2bfd28357bf4b42182b729bc"
+        }
+      },
+      {
+        "name": "EFV-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EFV-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:13Z",
+          "sha256": "8b9ac927c2459b39399d066fc1fd0faa6648313c93207700701bdc2d4d420d2d"
+        }
+      },
+      {
+        "name": "EIRL-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EIRL-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:02Z",
+          "sha256": "298b6cd035db2b9f6bce578858c655d3f96a6f8ec46f4db39bd472fbe4aa5297"
+        }
+      },
+      {
+        "name": "EIS-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EIS-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:04Z",
+          "sha256": "9dae61a8085598bf48c04e2acab67d7f4931d96e038dc95c98c9b10ef26a6c8f"
+        }
+      },
+      {
+        "name": "ENZL-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/ENZL-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:02Z",
+          "sha256": "a544ea456402c3df48aedd5da55eea93c15463e5fbe145bf5fcc14b14a311336"
+        }
+      },
+      {
+        "name": "EPOL-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EPOL-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:54Z",
+          "sha256": "97bb9326b4750b4e3fb2ec4fb1fa1c89b07d5ec407b1ea2d229129630474d739"
+        }
+      },
+      {
+        "name": "EPU-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EPU-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:03Z",
+          "sha256": "a6f42d768b41f03016f0b289fcf8856d00628471c4c4ba500200803a9941cd52"
+        }
+      },
+      {
+        "name": "EWJ-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWJ-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:50Z",
+          "sha256": "29d67aa14fc5ed9d0d2dd171d9537b0c260dda3c819deb1011f8f9a089d78ea9"
+        }
+      },
+      {
+        "name": "EWM-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWM-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:05Z",
+          "sha256": "06347ebb6157585faff08e9e751cae779835243245885f07b415d1c981bea7c7"
+        }
+      },
+      {
+        "name": "EWN-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWN-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:59Z",
+          "sha256": "3fa11f909edaaf40be2c80bb03126a84907966d0b616187cc9dbc53dd79d7e74"
+        }
+      },
+      {
+        "name": "EWO-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWO-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:06Z",
+          "sha256": "61667c7f4f51d517cfe617f315254643bbee54082fb176d1b94d97e1d129bcfa"
+        }
+      },
+      {
+        "name": "EWP-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWP-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:01Z",
+          "sha256": "1efdda0e18819456fb6c8e832147faa69c4ac51ef9d96f75ffbc3d02178b1c77"
+        }
+      },
+      {
+        "name": "EWT-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWT-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:53Z",
+          "sha256": "3a8a808d250069a3b03c88d3ccfd0ca4225e0b3fa69d41432a17816301e0cd23"
+        }
+      },
+      {
+        "name": "EWW-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWW-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:52Z",
+          "sha256": "7af03b2096198f0a2c42daf2c830b9d5b83d33fb403091b1b26582560a5dbfe0"
+        }
+      },
+      {
+        "name": "EWY-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWY-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:54Z",
+          "sha256": "847f477f70442e30ef04ae5c81b2429e6030a40caf62205fa773f0d27cb4da49"
+        }
+      },
+      {
+        "name": "EWZ-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EWZ-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:51Z",
+          "sha256": "572efcef908346f21a509e7fd9cf3f773c5c3f3296ea71a1c24d44a78f86e753"
+        }
+      },
+      {
+        "name": "EZA-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/EZA-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:57Z",
+          "sha256": "9705da95266b87b4a9dbb2a128eee87a8c1d1eb4fc0378d12275ef57a5e317de"
+        }
+      },
+      {
+        "name": "GLD-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/GLD-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:09Z",
+          "sha256": "57699f130630bf84876dab178e1665329b8784f785818e7a132f5b42a9b3c57e"
+        }
+      },
+      {
+        "name": "HDV-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/HDV-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:41Z",
+          "sha256": "495ea998db28e908b20816e7c886fb2b05bc1b0916cb9c1df99e6fa1773a199d"
+        }
+      },
+      {
+        "name": "HYG-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/HYG-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:19Z",
+          "sha256": "fe593fad73e2aa899e3fdb08aa105abf72c11b4698dc954ef0f9b7cd7518b6d3"
+        }
+      },
+      {
+        "name": "IAU-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/IAU-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:10Z",
+          "sha256": "b2df2f1cf45d89330fe777341b3c62113d4da61b77a229e3bb258a0cb49789d2"
+        }
+      },
+      {
+        "name": "IBB-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/IBB-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:31Z",
+          "sha256": "5a65fb7a7064c4eac3a739d67eed4eb167da1b1c1535b82ca31ec945d02603fd"
+        }
+      },
+      {
+        "name": "IEF-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/IEF-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:17Z",
+          "sha256": "102f0f18714ea42e7d39fe88982a907a8550912668ee2d32dbc1c25e3a39484c"
+        }
+      },
+      {
+        "name": "ILF-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/ILF-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:58Z",
+          "sha256": "9447d5fd60c9feb122bb7140b1baf7e9b7e97e836a7abc3c164a6ebc50e6822c"
+        }
+      },
+      {
+        "name": "INDA-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/INDA-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:51Z",
+          "sha256": "e3b3942a5c68cd42a6cb69cebafbc62eb2a4cbb8ba49b959d6e89ce27f650d6d"
+        }
+      },
+      {
+        "name": "IVV-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/IVV-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:07Z",
+          "sha256": "ee9f102f0c1860007697faafea9e434a27d501fa9a2e6cee222ab29aad08e162"
+        }
+      },
+      {
+        "name": "IWB-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/IWB-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:11Z",
+          "sha256": "bccd13912ba54941216507b3e0faf38acead52682877e52016e0733efea076c8"
+        }
+      },
+      {
+        "name": "IWD-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/IWD-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:13Z",
+          "sha256": "8bc9f30abfd0753cc0d903f61034b057e0b83b8ad847e9179d7269e4694f87e6"
+        }
+      },
+      {
+        "name": "IWF-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/IWF-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:12Z",
+          "sha256": "2517eb31eb1f51464244cbd2cbb518fd637cb2618283ed6e2436fa1b3dea5087"
+        }
+      },
+      {
+        "name": "IWM-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/IWM-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:36Z",
+          "sha256": "2459c0dea837bdf292382ef32cac81c29b5142c4efbc3ac26826b6df8558dbc8"
+        }
+      },
+      {
+        "name": "LQD-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/LQD-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:19Z",
+          "sha256": "c20896f6a1fe3289c80291fd54434fb89464cb962b17279dd2385070389d7e50"
+        }
+      },
+      {
+        "name": "MTUM-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/MTUM-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:43Z",
+          "sha256": "28eb9b65c6016c1b95239bc577b4e2ea662a49d0f9887281f05a531fab00b1db"
+        }
+      },
+      {
+        "name": "NOBL-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/NOBL-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:39Z",
+          "sha256": "fc6ec02239205f2b3e80336d386995116baee472ac471bdc624f27111961afcd"
+        }
+      },
+      {
+        "name": "QQQ-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/QQQ-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:04Z",
+          "sha256": "96fa43521fbc8c876cd98a19b0800dd80b3604f05a146505b2d28502dedb7413"
+        }
+      },
+      {
+        "name": "QQQM-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/QQQM-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:37Z",
+          "sha256": "26f68797f9dff13e7ff7988c8c43c1b92cf136d64d6b73d9a473607381744103"
+        }
+      },
+      {
+        "name": "QUAL-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/QUAL-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:43Z",
+          "sha256": "03a84ca9d09b22aa0a8b880d349726165a36890576975acd3e9e17e29db7a545"
+        }
+      },
+      {
+        "name": "RPD-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/RPD-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:09Z",
+          "sha256": "f9bc7bd6d2f71137af27a4862cebb79039634b4214e6a00337aa9b412902df61"
+        }
+      },
+      {
+        "name": "RPV-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/RPV-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:08Z",
+          "sha256": "293f76699cca6286de894671caab5560b8acf6706b9b861f8127552fd38fb8e2"
+        }
+      },
+      {
+        "name": "RSP-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/RSP-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:42Z",
+          "sha256": "702856725d876e2ae345bd91fdcdf11a597c6fc42ed1f71bb4ecdbbc25f4e2e2"
+        }
+      },
+      {
+        "name": "SCHD-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/SCHD-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:38Z",
+          "sha256": "6a5c4e012ac4d2b5f3a65783086e755221bab466644239aa6447746901739ef2"
+        }
+      },
+      {
+        "name": "SLV-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/SLV-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:11Z",
+          "sha256": "e644025819bf7b4f3afe243c181a195c63f9e10b60c19fb1bfe5ff2e5a889e8f"
+        }
+      },
+      {
+        "name": "SMH-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/SMH-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:30Z",
+          "sha256": "67478d5fb8969983c0712e63104a8842e995e472769fff1abd1465168b25473a"
+        }
+      },
+      {
+        "name": "SOXX-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/SOXX-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:31Z",
+          "sha256": "4042b4a4faa0dc9d5749486937472a06539432e6a106bed6d3cb7769b37f7851"
+        }
+      },
+      {
+        "name": "SPGP-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/SPGP-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:07Z",
+          "sha256": "e796295ed5636f52e73076ecc1ae1882261d9d69ee4060722c02b9f7f5c467e0"
+        }
+      },
+      {
+        "name": "SPHD-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/SPHD-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:40Z",
+          "sha256": "5af9491f45919047e5898a9f0a2bda63c1b5026230754edda3e8467c8eb9dad8"
+        }
+      },
+      {
+        "name": "SPY-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/SPY-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:04Z",
+          "sha256": "4dab9e1f344083e6dbeb9adbcd3d6922b309045f99293013c7cf21c53bcda6cb"
+        }
+      },
+      {
+        "name": "THD-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/THD-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:55Z",
+          "sha256": "72521b4a902f41fd7b5c920d594d6ab4150e1cd1375ecf44b6a4028a04263104"
+        }
+      },
+      {
+        "name": "TIP-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/TIP-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:47Z",
+          "sha256": "1a50c964c84a6cd93e5088ccdaba88da3a3a857c5b73309e973897dc3f0a1dfd"
+        }
+      },
+      {
+        "name": "TLT-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/TLT-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:18Z",
+          "sha256": "6d8337a2c16b0482e13dd54e6148ed89fe105b7f906219a2fc942f055e5fbe55"
+        }
+      },
+      {
+        "name": "TUR-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/TUR-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:56Z",
+          "sha256": "abd0eb37e22d6d2ed06cee799d5c6ddab0e70ba4e976d25f8688856f579e2423"
+        }
+      },
+      {
+        "name": "USMV-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/USMV-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:45Z",
+          "sha256": "4f56d6edd2310fbf29ad547424e3b6de5f67ff56c562d0d9114ab1daf5c197da"
+        }
+      },
+      {
+        "name": "VB-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VB-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:34Z",
+          "sha256": "a3e90a267db162d11a4ce5ab99008c29ea5f85011a20f6c70feb57b110f46981"
+        }
+      },
+      {
+        "name": "VCSH-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VCSH-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:47Z",
+          "sha256": "719eba29153a0190eab5ec67554f56de96a52951d272f2417fa038ede2ca894c"
+        }
+      },
+      {
+        "name": "VEA-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VEA-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:16Z",
+          "sha256": "fe6ac92a4d270fba9a95cf77ef2670d10aafc23239aed147883bfb0e88164acc"
+        }
+      },
+      {
+        "name": "VFMF-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VFMF-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:01:09Z",
+          "sha256": "fa57f08fbde659f7cc38a0ad54fdbf897d4826b717a13b0afe3c575a2c9aa5e7"
+        }
+      },
+      {
+        "name": "VGSH-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VGSH-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:48Z",
+          "sha256": "625eaf7c7e91d5549f7f86dd7fa3aaf80ee34a9bb8829d2a59ebc2e93edc6ee1"
+        }
+      },
+      {
+        "name": "VLUE-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VLUE-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:44Z",
+          "sha256": "e01b41d40a3f7bae89ce4686f5b72db71a08ebf35e5c1732f25e59bddf3c4266"
+        }
+      },
+      {
+        "name": "VO-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VO-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:35Z",
+          "sha256": "a58ea29194f4433b0ee02cdc818fdfdee853afc97d3feb7985814975b4817ba8"
+        }
+      },
+      {
+        "name": "VOO-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VOO-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:06Z",
+          "sha256": "e001e43e4b261240699f81e4ee723a68b42940b2ca62263c64f7af4bc52b7ddc"
+        }
+      },
+      {
+        "name": "VT-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VT-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:12Z",
+          "sha256": "ea4ded14f923da38b32803650e8bcc9f07632497d12ffe8494be18f21e7e894a"
+        }
+      },
+      {
+        "name": "VTI-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VTI-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:05Z",
+          "sha256": "203d97fd1724ee3715699916fa93c0fe86c70ea121851951ee8d4f48834b9b21"
+        }
+      },
+      {
+        "name": "VTV-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VTV-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:33Z",
+          "sha256": "dc1f6d92c5f59391fe6956fdc6e6aeba283c7bd832cd0d5e2e79cada8243fc8e"
+        }
+      },
+      {
+        "name": "VUG-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VUG-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:32Z",
+          "sha256": "b746ab34a5adbd594cfb86c50aacdaa1769b6e829904b4c449e55930f7c976d2"
+        }
+      },
+      {
+        "name": "VWO-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VWO-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:14Z",
+          "sha256": "cb90299ba786e57ea4aaa1d491493c58cfebc56bfd82975b6d5b3d8d9cf5bfb1"
+        }
+      },
+      {
+        "name": "VXUS-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VXUS-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:13Z",
+          "sha256": "62e7afff8c397315dff18032ac7fa51fd2f8952c3bc575e34518e1e247e6af67"
+        }
+      },
+      {
+        "name": "VYM-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/VYM-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:39Z",
+          "sha256": "2d6ccc4206b39a6d59adf10d273298725e1590b5cfb371193dba5c5ccb45c420"
+        }
+      },
+      {
+        "name": "XLB-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLB-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:27Z",
+          "sha256": "dc9194f001fedb67719429d100fc0c2ebded1356326a63da282097bb794c473f"
+        }
+      },
+      {
+        "name": "XLC-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLC-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:28Z",
+          "sha256": "8b9f1e534b43ad21a8471fedefcc22cdc35ca082895ee86b33da6e7aec2d2d41"
+        }
+      },
+      {
+        "name": "XLE-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLE-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:23Z",
+          "sha256": "82c1ea15c5ab25281660597e08c3042ad77df98e4c34f0ba75d4e354afc598ea"
+        }
+      },
+      {
+        "name": "XLF-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLF-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:20Z",
+          "sha256": "8262fcd524ab7ec537d7a48bffa102cd08f8d644c47f221b10e14f6f03cc1395"
+        }
+      },
+      {
+        "name": "XLI-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLI-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:23Z",
+          "sha256": "a55107db82c6a35e39438f30d141eac4419cb684600c92f859b5c45d6d080375"
+        }
+      },
+      {
+        "name": "XLK-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLK-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:21Z",
+          "sha256": "4d0097f199a3f03e296d67711526bfc60ea0c38a5c14a35a85c11f4fbd596675"
+        }
+      },
+      {
+        "name": "XLP-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLP-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:24Z",
+          "sha256": "a95e6f98d84fd31e902ba8b5df4ff69aa6770303bf82f632cecc04fd899990a1"
+        }
+      },
+      {
+        "name": "XLRE-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLRE-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:27Z",
+          "sha256": "7319321cc68b90754cbe650f63d6a235be1d200e60cee4c41fc751b30eac66c9"
+        }
+      },
+      {
+        "name": "XLU-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLU-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:26Z",
+          "sha256": "0a43da7a453d1378f8c6c4704fc5a470f34cf75c990ec65fd2fbeaffc00e490d"
+        }
+      },
+      {
+        "name": "XLV-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLV-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:22Z",
+          "sha256": "f0046114943e68ae01c1629cd89346835e8e5b4f7b50533b5f249ff4b7dda528"
+        }
+      },
+      {
+        "name": "XLY-1d",
+        "kind": "tape",
+        "envelope_kind": "quant.tape.v1",
+        "path": "tapes/XLY-1d.json",
+        "span": {
+          "first_ts": 1639146600000,
+          "last_ts": 1796826600000,
+          "rows": 1254
+        },
+        "provenance": {
+          "source": "ingest:yahoo",
+          "fetched_at": "2026-12-10T07:00:25Z",
+          "sha256": "142e8973693dfae3c40fcc286f297d4849f32feb6363d8fa87bfb5be1a3dd519"
+        }
+      }
+    ]
+  }
+}

@@ -428,3 +428,8 @@ pub use json_codec::{from_envelope_str, to_envelope_string};
 mod registry;
 #[cfg(feature = "registry")]
 pub use registry::*;
+
+#[cfg(feature = "catalog")]
+mod catalog;
+#[cfg(feature = "catalog")]
+pub use catalog::*;
