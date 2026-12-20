@@ -106,7 +106,8 @@ fn validate(args: &[String]) -> Result<(), Box<dyn Error>> {
 fn align(args: &[String]) -> Result<(), Box<dyn Error>> {
     let dir = args.get(1).ok_or("align needs <registry-dir>")?;
     let tape_path = args.get(2).ok_or("align needs <tape.json>")?;
-    let tape = tape_kit::from_envelope_str(&std::fs::read_to_string(tape_path)?)?;
+    let loaded = tape_kit::load::load_text(Path::new(tape_path))?;
+    let tape = tape_kit::from_envelope_str(loaded.as_str().ok_or("tape file is not UTF-8")?)?;
     let mut factors: Option<Registry> = None;
     let mut rate: Option<Registry> = None;
     for path in json_files(dir)? {

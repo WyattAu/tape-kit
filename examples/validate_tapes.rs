@@ -20,9 +20,10 @@ fn main() {
         if f.extension().and_then(|e| e.to_str()) != Some("json") {
             continue;
         }
-        let s = std::fs::read_to_string(&f).expect("read");
+        let loaded = tape_kit::load::load_text(&f).expect("read");
+        let s = loaded.as_str().expect("utf8");
         let name = f.file_name().unwrap().to_string_lossy().to_string();
-        match tape_kit::from_envelope_str(&s) {
+        match tape_kit::from_envelope_str(s) {
             Ok(tape) => {
                 candles_total += tape.candles().len() as u64;
                 ok += 1;

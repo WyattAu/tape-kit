@@ -21,10 +21,14 @@ json = ["std", "dep:serde", "dep:serde_json"]
 # versioned, provenance-stamped series (`quant.registry.v1`) with the
 # estate civil-date core and SHA-256 checksums.
 registry = ["json", "dep:civil-date", "dep:sha2"]
+# `load` adds the whole-file loader: files >= 2 MiB mmap read-only with
+# best-effort THP advice (HUGEPAGES-STANDARD HP-1/HP-2/HP-9), smaller
+# files stay plain `fs::read`.
+load = ["std", "dep:memmap2"]
 # `catalog` adds the dataset catalog (D-07): discover every dataset under
 # a data root, emit `quant.catalog.v1`, and validate a stored catalog
 # against the files on disk (hash + span + kind) as a drift gate.
-catalog = ["registry"]
+catalog = ["registry", "load"]
 
 [dependencies]
 thiserror = { version = "2", default-features = false }
@@ -34,6 +38,11 @@ serde_json = { version = "1", features = ["std"], optional = true }
 civil-date = { version = "0.2", optional = true }
 sha2 = { version = "0.10", default-features = false, optional = true }
 
+[target.'cfg(not(target_family = "wasm"))'.dependencies]
+# Read-only whole-file mappings on the large-load path (feature `load`).
+# Wasm has no mmap; the loader falls back to `fs::read` there.
+memmap2 = { version = "0.9", optional = true }
+
 [dev-dependencies]
 serde_json = "1"
 
@@ -42,21 +51,23 @@ serde_json = "1"
 # the plain unit tests still run under wasmtime.
 [target.'cfg(not(target_family = "wasm"))'.dev-dependencies]
 proptest = "1"
+# tests/thp.rs drives raw mmap/madvise for the HP-8 control/treatment arms.
+libc = "0.2"
 
 [package.metadata.docs.rs]
 all-features = true
 
 [[example]]
 name = "validate_tapes"
-required-features = ["json"]
+required-features = ["json", "load"]
 
 [[example]]
 name = "gap_report"
-required-features = ["json"]
+required-features = ["json", "load"]
 
 [[example]]
 name = "registry_tool"
-required-features = ["registry"]
+required-features = ["registry", "load"]
 
 [[example]]
 name = "catalog_tool"

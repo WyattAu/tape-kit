@@ -429,6 +429,9 @@ mod registry;
 #[cfg(feature = "registry")]
 pub use registry::*;
 
+#[cfg(feature = "load")]
+pub mod load;
+
 #[cfg(feature = "catalog")]
 mod catalog;
 #[cfg(feature = "catalog")]

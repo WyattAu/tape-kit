@@ -51,8 +51,9 @@ fn main() {
         if path.extension().and_then(|e| e.to_str()) != Some("json") {
             continue;
         }
-        let s = std::fs::read_to_string(&path).expect("read");
-        let tape = from_envelope_str(&s).expect("valid tape envelope");
+        let loaded = tape_kit::load::load_text(&path).expect("read");
+        let s = loaded.as_str().expect("utf8");
+        let tape = from_envelope_str(s).expect("valid tape envelope");
         tapes.insert(tape.meta.symbol.clone(), tape);
     }
     assert!(!tapes.is_empty(), "no tapes in {dir}");

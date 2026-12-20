@@ -448,12 +448,15 @@ fn entry_for(root: &Path, spec: &DatasetSpec, path: &Path) -> Result<CatalogEntr
     let name = path
         .file_stem()
         .map_or_else(|| rel.clone(), |stem| stem.to_string_lossy().into_owned());
-    let bytes = fs::read(path).map_err(|error| CatalogError::Io {
+    // Large tapes load through the mmap + THP-advice loader (HP standard);
+    // bytes and UTF-8 view are identical to the previous `fs::read` result.
+    let loaded = crate::load::load_text(path).map_err(|error| CatalogError::Io {
         path: rel.clone(),
         error: error.to_string(),
     })?;
-    let sha256 = sha256_hex(&bytes);
-    let text = core::str::from_utf8(&bytes).ok();
+    let bytes = loaded.as_bytes();
+    let sha256 = sha256_hex(bytes);
+    let text = loaded.as_str();
     let header = text.and_then(parse_header);
 
     let extracted = match spec.kind {
