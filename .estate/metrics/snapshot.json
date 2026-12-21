@@ -1,0 +1,105 @@
+{
+  "data": {
+    "collected_at": "2026-12-21T09:33:34Z",
+    "commit": "af9a8c0",
+    "families": {
+      "cargo": {
+        "data": {
+          "crate": "tape-kit",
+          "downloads": 2,
+          "downloads_recent": 2,
+          "source": "https://crates.io/crates/tape-kit",
+          "status": "ok",
+          "version_local": "0.1.0",
+          "version_published": "0.1.0",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-21T09:33:32Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-20T01:00:17Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.238,
+          "repo": "WyattAu/tape-kit",
+          "runs_completed": 21,
+          "runs_success": 5,
+          "source": "https://github.com/WyattAu/tape-kit/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-21T09:33:33Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [],
+          "advisories_open": 0,
+          "source": "cargo audit (tape-kit)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-21T09:33:34Z",
+        "ver": 1
+      }
+    },
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/tape-kit",
+        "unit": "text",
+        "value": "0.1.0"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/tape-kit",
+        "unit": "count",
+        "value": 2
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/tape-kit/actions",
+        "unit": "ratio",
+        "value": 0.238
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/tape-kit/actions",
+        "unit": "count",
+        "value": 21
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 0
+      }
+    ],
+    "repo": "tape-kit",
+    "repo_slug": "WyattAu/tape-kit"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-21T09:33:34Z",
+  "ver": 1
+}
