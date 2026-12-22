@@ -436,3 +436,8 @@ pub mod load;
 mod catalog;
 #[cfg(feature = "catalog")]
 pub use catalog::*;
+
+#[cfg(feature = "lifecycle")]
+mod lifecycle;
+#[cfg(feature = "lifecycle")]
+pub use lifecycle::*;

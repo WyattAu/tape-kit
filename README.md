@@ -87,3 +87,26 @@ cargo run --features catalog --example catalog_tool -- \
 cargo run --features catalog --example catalog_tool -- \
   validate /fast/quant-data docs/data-catalog.json
 ```
+
+## Data lifecycle (D-06)
+
+The `lifecycle` feature measures a data root and gates it against the
+checksum sources:
+
+- `report` walks a root and prints one row per (directory unit, storage
+  class): files, bytes, newest write, idle days, retention, `OVERDUE`.
+- `check` re-discovers the typed dataset directories and compares them
+  with a stored `quant.catalog.v1` catalog (hash, span, kind, missing,
+  orphan, duplicate, unsorted) and, when supplied, verifies the
+  `quant.data-manifest.v1` checksum ledger (missing, unreadable, size,
+  hash). Nonzero exit on any drift.
+
+Full layout, retention, checksum and crash-recovery notes:
+[docs/DATA-LIFECYCLE.md](docs/DATA-LIFECYCLE.md).
+
+```bash
+cargo run --features lifecycle --example lifecycle_tool -- report /fast --depth 1
+cargo run --features lifecycle --example lifecycle_tool -- \
+  check /fast/quant-data docs/data-catalog.json \
+  --manifest /fast/quant-data/MANIFEST.json
+```

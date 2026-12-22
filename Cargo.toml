@@ -29,6 +29,10 @@ load = ["std", "dep:memmap2"]
 # a data root, emit `quant.catalog.v1`, and validate a stored catalog
 # against the files on disk (hash + span + kind) as a drift gate.
 catalog = ["registry", "load"]
+# `lifecycle` adds the /fast data lifecycle tooling (D-06): a per-directory
+# size/age/retention-class report, and a checksum + orphan gate against a
+# catalog or the per-file `quant.data-manifest.v1` manifest.
+lifecycle = ["catalog"]
 
 [dependencies]
 thiserror = { version = "2", default-features = false }
@@ -72,3 +76,7 @@ required-features = ["registry", "load"]
 [[example]]
 name = "catalog_tool"
 required-features = ["catalog"]
+
+[[example]]
+name = "lifecycle_tool"
+required-features = ["lifecycle"]

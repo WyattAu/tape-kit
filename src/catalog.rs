@@ -403,7 +403,7 @@ fn is_hidden(path: &Path) -> bool {
 }
 
 /// Relative, `/`-separated path of `path` under `root`.
-fn relative_path(root: &Path, path: &Path) -> String {
+pub(crate) fn relative_path(root: &Path, path: &Path) -> String {
     let rel = path.strip_prefix(root).unwrap_or(path);
     rel.components()
         .map(|component| component.as_os_str().to_string_lossy().into_owned())
