@@ -1,54 +1,80 @@
 {
   "data": {
-    "collected_at": "2026-12-21T09:33:34Z",
-    "commit": "af9a8c0",
+    "collected_at": "2026-12-22T13:12:21Z",
+    "commit": "95f8f6e",
     "families": {
       "cargo": {
-        "data": {
-          "crate": "tape-kit",
-          "downloads": 2,
-          "downloads_recent": 2,
-          "source": "https://crates.io/crates/tape-kit",
-          "status": "ok",
-          "version_local": "0.1.0",
-          "version_published": "0.1.0",
-          "workspace_crates": 1
-        },
-        "fmt": "estate.data",
-        "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-21T09:33:32Z",
-        "ver": 1
+        "crate": "tape-kit",
+        "downloads": 2,
+        "downloads_recent": 2,
+        "source": "https://crates.io/crates/tape-kit",
+        "status": "ok",
+        "version_local": "0.1.0",
+        "version_published": "0.1.0",
+        "workspace_crates": 1
       },
       "ci": {
-        "data": {
-          "last_failure": {
-            "at": "2026-12-20T01:00:17Z",
-            "workflow": "CI"
-          },
-          "pass_rate": 0.238,
-          "repo": "WyattAu/tape-kit",
-          "runs_completed": 21,
-          "runs_success": 5,
-          "source": "https://github.com/WyattAu/tape-kit/actions",
-          "status": "ok",
-          "window_days": 30
+        "last_failure": {
+          "at": "2026-12-22T11:46:33Z",
+          "workflow": "CI"
         },
-        "fmt": "estate.data",
-        "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-21T09:33:33Z",
-        "ver": 1
+        "pass_rate": 0.179,
+        "repo": "WyattAu/tape-kit",
+        "runs_completed": 28,
+        "runs_success": 5,
+        "source": "https://github.com/WyattAu/tape-kit/actions",
+        "status": "ok",
+        "window_days": 30
+      },
+      "code": {
+        "edition": "2021",
+        "features": 7,
+        "files": 16,
+        "lines": 5894,
+        "msrv": "1.85",
+        "source": "source scan + Cargo.toml",
+        "status": "ok",
+        "unsafe_blocks": 10,
+        "unwrap_expect": 186
+      },
+      "docs": {
+        "by_kind": {},
+        "by_status": {},
+        "registered": 0,
+        "source": "front matter scan (doc-format v1)",
+        "status": "ok",
+        "unregistered": 5
+      },
+      "git": {
+        "commits_90d": 15,
+        "contributors": 2,
+        "last_commit_age_days": 0,
+        "source": "git log/shortlog/tag",
+        "status": "ok",
+        "tags": 0
+      },
+      "graph": {
+        "deps_direct": 6,
+        "duplicate_crates": 1,
+        "duplicates": [
+          {
+            "crate": "cpufeatures",
+            "versions": 2
+          }
+        ],
+        "lock_packages": 66,
+        "source": "Cargo.lock",
+        "status": "ok"
       },
       "security": {
-        "data": {
-          "advisories": [],
-          "advisories_open": 0,
-          "source": "cargo audit (tape-kit)",
-          "status": "ok"
-        },
-        "fmt": "estate.data",
-        "kind": "estate.metrics.security",
-        "updated_at": "2026-12-21T09:33:34Z",
-        "ver": 1
+        "advisories": [],
+        "advisories_open": 0,
+        "source": "cargo audit (tape-kit)",
+        "status": "ok"
+      },
+      "size": {
+        "dir": "/home/wyatt/dev/src/github.com/WyattAu/tape-kit/target/release",
+        "status": "not-built"
       }
     },
     "metrics": [
@@ -78,14 +104,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/tape-kit/actions",
         "unit": "ratio",
-        "value": 0.238
+        "value": 0.179
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/tape-kit/actions",
         "unit": "count",
-        "value": 21
+        "value": 28
       },
       {
         "label": "measured",
@@ -100,6 +126,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-21T09:33:34Z",
+  "updated_at": "2026-12-22T13:12:21Z",
   "ver": 1
 }
