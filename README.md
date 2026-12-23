@@ -32,6 +32,14 @@ envelope codec (`kind: quant.tape.v1`).
 | wasm target tested in CI | true |
 | crate type | lib |
 
+## Ecosystem comparison (measured)
+
+| Crate | Version | Downloads | Stars | Open issues | MSRV | Direct deps |
+|---|---|---|---|---|---|---|
+| tape-kit | 0.1.0 | 2 | 0 | 0 | n/a | 5 |
+
+*Measured from crates.io and GitHub APIs on 2026-12-23. Sources in the snapshot.*
+
 <!-- estate-metrics managed: end -->
 
 ## Usage
