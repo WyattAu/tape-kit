@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-23T01:34:46Z",
-    "commit": "b3cbf37",
+    "collected_at": "2026-12-23T01:35:38Z",
+    "commit": "a689b61",
     "families": {
       "cargo": {
         "crate": "tape-kit",
@@ -37,6 +37,19 @@
         "unsafe_blocks": 10,
         "unwrap_expect": 186
       },
+      "competitors": {
+        "rows": [
+          {
+            "crate": "WyattAu",
+            "error": "https://crates.io/api/v1/crates/WyattAu: https://crates.io/api/v1/crates/WyattAu: status code 404",
+            "gh_error": "gh: https://api.github.com/repos/WyattAu: status code 404",
+            "github": "WyattAu"
+          }
+        ],
+        "set": [],
+        "source": "crates.io API + GitHub API + raw manifests",
+        "status": "ok"
+      },
       "docs": {
         "by_kind": {},
         "by_status": {},
@@ -46,7 +59,7 @@
         "unregistered": 5
       },
       "git": {
-        "commits_90d": 16,
+        "commits_90d": 17,
         "contributors": 2,
         "last_commit_age_days": 0,
         "source": "git log/shortlog/tag",
@@ -65,6 +78,19 @@
         "lock_packages": 66,
         "source": "Cargo.lock",
         "status": "ok"
+      },
+      "platform": {
+        "async_runtime": "sync",
+        "ci_os_runners": 0,
+        "crate_type": [
+          "lib"
+        ],
+        "edition": "2021",
+        "msrv": "1.85",
+        "no_std": false,
+        "source": "Cargo.toml + source scan + CI config",
+        "status": "ok",
+        "wasm_ci_tested": true
       },
       "security": {
         "advisories": [],
@@ -126,6 +152,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-23T01:34:46Z",
+  "updated_at": "2026-12-23T01:35:38Z",
   "ver": 1
 }
