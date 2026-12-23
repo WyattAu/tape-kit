@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-23T01:35:38Z",
-    "commit": "a689b61",
+    "collected_at": "2026-12-23T01:36:42Z",
+    "commit": "fd29f3c",
     "families": {
       "cargo": {
         "crate": "tape-kit",
@@ -59,7 +59,7 @@
         "unregistered": 5
       },
       "git": {
-        "commits_90d": 17,
+        "commits_90d": 18,
         "contributors": 2,
         "last_commit_age_days": 0,
         "source": "git log/shortlog/tag",
@@ -152,6 +152,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-23T01:35:38Z",
+  "updated_at": "2026-12-23T01:36:42Z",
   "ver": 1
 }
