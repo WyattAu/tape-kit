@@ -18,8 +18,8 @@ envelope codec (`kind: quant.tape.v1`).
 | cargo.version.published | 0.1.0 | measured | https://crates.io/crates/tape-kit |
 | cargo.downloads | 2 | measured | https://crates.io/crates/tape-kit |
 | workspace.crate_count | 1 | measured | cargo metadata |
-| ci.pass_rate.30d | 17.9 % | measured | https://github.com/WyattAu/tape-kit/actions |
-| ci.runs_completed.30d | 28 | measured | https://github.com/WyattAu/tape-kit/actions |
+| ci.pass_rate.30d | 17.2 % | measured | https://github.com/WyattAu/tape-kit/actions |
+| ci.runs_completed.30d | 29 | measured | https://github.com/WyattAu/tape-kit/actions |
 | security.advisories.open | 0 | measured | cargo audit |
 
 ## Platform compatibility
@@ -36,7 +36,7 @@ envelope codec (`kind: quant.tape.v1`).
 
 | Crate | Version | Downloads | Stars | Open issues | MSRV | Direct deps |
 |---|---|---|---|---|---|---|
-| tape-kit | 0.1.0 | 2 | 0 | 0 | n/a | 5 |
+| tape-kit | 0.1.0 | 2 | 0 | 1 | n/a | 5 |
 
 *Measured from crates.io and GitHub APIs on 2026-12-23. Sources in the snapshot.*
 

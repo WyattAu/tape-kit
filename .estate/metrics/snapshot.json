@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-23T01:49:31Z",
-    "commit": "d466692",
+    "collected_at": "2026-12-23T05:00:20Z",
+    "commit": "83ea219",
     "families": {
       "cargo": {
         "data": {
@@ -16,18 +16,18 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-23T01:49:28Z",
+        "updated_at": "2026-12-23T05:00:17Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-22T11:46:33Z",
+            "at": "2026-12-23T01:50:42Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.179,
+          "pass_rate": 0.172,
           "repo": "WyattAu/tape-kit",
-          "runs_completed": 28,
+          "runs_completed": 29,
           "runs_success": 5,
           "source": "https://github.com/WyattAu/tape-kit/actions",
           "status": "ok",
@@ -35,7 +35,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-23T01:49:29Z",
+        "updated_at": "2026-12-23T05:00:18Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +52,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-23T01:49:30Z",
+        "updated_at": "2026-12-23T05:00:19Z",
         "ver": 1
       },
       "competitors": {
@@ -65,7 +65,7 @@
               "github": "WyattAu/tape-kit",
               "license": "MIT",
               "msrv": "n/a",
-              "open_issues": 0,
+              "open_issues": 1,
               "stars": 0,
               "version": "0.1.0"
             }
@@ -76,7 +76,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-23T01:49:31Z",
+        "updated_at": "2026-12-23T05:00:19Z",
         "ver": 1
       },
       "docs": {
@@ -90,12 +90,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-23T01:49:31Z",
+        "updated_at": "2026-12-23T05:00:19Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 20,
+          "commits_90d": 21,
           "contributors": 2,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -104,7 +104,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-23T01:49:31Z",
+        "updated_at": "2026-12-23T05:00:20Z",
         "ver": 1
       },
       "graph": {
@@ -123,7 +123,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-23T01:49:31Z",
+        "updated_at": "2026-12-23T05:00:20Z",
         "ver": 1
       },
       "platform": {
@@ -142,7 +142,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-23T01:49:30Z",
+        "updated_at": "2026-12-23T05:00:19Z",
         "ver": 1
       },
       "security": {
@@ -154,7 +154,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-23T01:49:30Z",
+        "updated_at": "2026-12-23T05:00:19Z",
         "ver": 1
       },
       "size": {
@@ -164,7 +164,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-23T01:49:31Z",
+        "updated_at": "2026-12-23T05:00:20Z",
         "ver": 1
       }
     },
@@ -195,14 +195,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/tape-kit/actions",
         "unit": "ratio",
-        "value": 0.179
+        "value": 0.172
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/tape-kit/actions",
         "unit": "count",
-        "value": 28
+        "value": 29
       },
       {
         "label": "measured",
@@ -217,6 +217,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-23T01:49:31Z",
+  "updated_at": "2026-12-23T05:00:20Z",
   "ver": 1
 }
