@@ -22,6 +22,16 @@ envelope codec (`kind: quant.tape.v1`).
 | ci.runs_completed.30d | 28 | measured | https://github.com/WyattAu/tape-kit/actions |
 | security.advisories.open | 0 | measured | cargo audit |
 
+## Platform compatibility
+
+| Dimension | Value |
+|---|---|
+| MSRV | 1.85 |
+| Edition | 2021 |
+| no_std | false |
+| wasm target tested in CI | true |
+| crate type | lib |
+
 <!-- estate-metrics managed: end -->
 
 ## Usage

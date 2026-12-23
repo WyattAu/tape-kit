@@ -1,41 +1,59 @@
 {
   "data": {
-    "collected_at": "2026-12-23T01:36:42Z",
-    "commit": "fd29f3c",
+    "collected_at": "2026-12-23T01:39:02Z",
+    "commit": "86b67ba",
     "families": {
       "cargo": {
-        "crate": "tape-kit",
-        "downloads": 2,
-        "downloads_recent": 2,
-        "source": "https://crates.io/crates/tape-kit",
-        "status": "ok",
-        "version_local": "0.1.0",
-        "version_published": "0.1.0",
-        "workspace_crates": 1
+        "data": {
+          "crate": "tape-kit",
+          "downloads": 2,
+          "downloads_recent": 2,
+          "source": "https://crates.io/crates/tape-kit",
+          "status": "ok",
+          "version_local": "0.1.0",
+          "version_published": "0.1.0",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-23T01:38:59Z",
+        "ver": 1
       },
       "ci": {
-        "last_failure": {
-          "at": "2026-12-22T11:46:33Z",
-          "workflow": "CI"
+        "data": {
+          "last_failure": {
+            "at": "2026-12-22T11:46:33Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.179,
+          "repo": "WyattAu/tape-kit",
+          "runs_completed": 28,
+          "runs_success": 5,
+          "source": "https://github.com/WyattAu/tape-kit/actions",
+          "status": "ok",
+          "window_days": 30
         },
-        "pass_rate": 0.179,
-        "repo": "WyattAu/tape-kit",
-        "runs_completed": 28,
-        "runs_success": 5,
-        "source": "https://github.com/WyattAu/tape-kit/actions",
-        "status": "ok",
-        "window_days": 30
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-23T01:39:01Z",
+        "ver": 1
       },
       "code": {
-        "edition": "2021",
-        "features": 7,
-        "files": 16,
-        "lines": 5894,
-        "msrv": "1.85",
-        "source": "source scan + Cargo.toml",
-        "status": "ok",
-        "unsafe_blocks": 10,
-        "unwrap_expect": 186
+        "data": {
+          "edition": "2021",
+          "features": 7,
+          "files": 16,
+          "lines": 5894,
+          "msrv": "1.85",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 10,
+          "unwrap_expect": 186
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-23T01:39:01Z",
+        "ver": 1
       },
       "competitors": {
         "rows": [
@@ -51,46 +69,70 @@
         "status": "ok"
       },
       "docs": {
-        "by_kind": {},
-        "by_status": {},
-        "registered": 0,
-        "source": "front matter scan (doc-format v1)",
-        "status": "ok",
-        "unregistered": 5
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 5
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-23T01:39:02Z",
+        "ver": 1
       },
       "git": {
-        "commits_90d": 18,
-        "contributors": 2,
-        "last_commit_age_days": 0,
-        "source": "git log/shortlog/tag",
-        "status": "ok",
-        "tags": 0
+        "data": {
+          "commits_90d": 19,
+          "contributors": 2,
+          "last_commit_age_days": 0,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-23T01:39:02Z",
+        "ver": 1
       },
       "graph": {
-        "deps_direct": 6,
-        "duplicate_crates": 1,
-        "duplicates": [
-          {
-            "crate": "cpufeatures",
-            "versions": 2
-          }
-        ],
-        "lock_packages": 66,
-        "source": "Cargo.lock",
-        "status": "ok"
+        "data": {
+          "deps_direct": 6,
+          "duplicate_crates": 1,
+          "duplicates": [
+            {
+              "crate": "cpufeatures",
+              "versions": 2
+            }
+          ],
+          "lock_packages": 66,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-23T01:39:02Z",
+        "ver": 1
       },
       "platform": {
-        "async_runtime": "sync",
-        "ci_os_runners": 0,
-        "crate_type": [
-          "lib"
-        ],
-        "edition": "2021",
-        "msrv": "1.85",
-        "no_std": false,
-        "source": "Cargo.toml + source scan + CI config",
-        "status": "ok",
-        "wasm_ci_tested": true
+        "data": {
+          "async_runtime": "sync",
+          "ci_os_runners": 0,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2021",
+          "msrv": "1.85",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": true
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-23T01:39:01Z",
+        "ver": 1
       },
       "security": {
         "advisories": [],
@@ -99,8 +141,14 @@
         "status": "ok"
       },
       "size": {
-        "dir": "/home/wyatt/dev/src/github.com/WyattAu/tape-kit/target/release",
-        "status": "not-built"
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/tape-kit/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-23T01:39:02Z",
+        "ver": 1
       }
     },
     "metrics": [
@@ -152,6 +200,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-23T01:36:42Z",
+  "updated_at": "2026-12-23T01:39:02Z",
   "ver": 1
 }
