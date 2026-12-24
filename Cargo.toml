@@ -80,3 +80,6 @@ required-features = ["catalog"]
 [[example]]
 name = "lifecycle_tool"
 required-features = ["lifecycle"]
+
+[profile.test]
+overflow-checks = true
