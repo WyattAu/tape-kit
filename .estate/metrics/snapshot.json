@@ -1,7 +1,12 @@
 {
   "data": {
+<<<<<<< Updated upstream
     "collected_at": "2026-12-23T01:49:31Z",
     "commit": "d466692",
+=======
+    "collected_at": "2026-12-26T19:19:22Z",
+    "commit": "cf10fbf",
+>>>>>>> Stashed changes
     "families": {
       "cargo": {
         "data": {
@@ -16,7 +21,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:28Z",
+=======
+        "updated_at": "2026-12-26T19:19:19Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "ci": {
@@ -35,7 +44,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:29Z",
+=======
+        "updated_at": "2026-12-26T19:19:20Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "code": {
@@ -52,7 +65,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:30Z",
+=======
+        "updated_at": "2026-12-26T19:19:21Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "competitors": {
@@ -76,7 +93,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:31Z",
+=======
+        "updated_at": "2026-12-26T19:19:22Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "docs": {
@@ -90,12 +111,20 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:31Z",
+=======
+        "updated_at": "2026-12-26T19:19:22Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "git": {
         "data": {
+<<<<<<< Updated upstream
           "commits_90d": 20,
+=======
+          "commits_90d": 29,
+>>>>>>> Stashed changes
           "contributors": 2,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -104,7 +133,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:31Z",
+=======
+        "updated_at": "2026-12-26T19:19:22Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "graph": {
@@ -123,7 +156,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:31Z",
+=======
+        "updated_at": "2026-12-26T19:19:22Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "platform": {
@@ -142,7 +179,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:30Z",
+=======
+        "updated_at": "2026-12-26T19:19:21Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "security": {
@@ -154,7 +195,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:30Z",
+=======
+        "updated_at": "2026-12-26T19:19:21Z",
+>>>>>>> Stashed changes
         "ver": 1
       },
       "size": {
@@ -164,7 +209,11 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
+<<<<<<< Updated upstream
         "updated_at": "2026-12-23T01:49:31Z",
+=======
+        "updated_at": "2026-12-26T19:19:22Z",
+>>>>>>> Stashed changes
         "ver": 1
       }
     },
@@ -217,6 +266,10 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
+<<<<<<< Updated upstream
   "updated_at": "2026-12-23T01:49:31Z",
+=======
+  "updated_at": "2026-12-26T19:19:22Z",
+>>>>>>> Stashed changes
   "ver": 1
 }
