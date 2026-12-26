@@ -41,7 +41,6 @@ envelope codec (`kind: quant.tape.v1`).
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | tape-kit | 0.1.0 | 2 | 0 | 0 | n/a | 5 | false | false |
-| serde_json | 1.0.157 | 1929571993 | 5769 | 264 | n/a | 6 | true | false |
 </details>
 
 ```mermaid
@@ -49,7 +48,7 @@ xychart-beta
     title "cargo.downloads"
     x-axis [12-21, 12-22, 12-23, 12-24, 12-25, 12-26]
     y-axis 0 --> 3
-    line [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+    line [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
 ```
 
 ```mermaid
@@ -57,7 +56,7 @@ xychart-beta
     title "ci.pass_rate.30d"
     x-axis [12-21, 12-22, 12-23, 12-24, 12-25, 12-26]
     y-axis 0 --> 1
-    line [0.238, 0.208, 0.179, 0.179, 0.179, 0.179, 0.179, 0.172, 0.172, 0.167, 0.167, 0.167]
+    line [0.238, 0.208, 0.179, 0.179, 0.179, 0.179, 0.179, 0.172, 0.172, 0.167, 0.167, 0.167, 0.167]
 ```
 
 <details>
@@ -67,7 +66,6 @@ xychart-beta
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | tape-kit | 0.1.0 | 2 | 0 | 0 | n/a | 5 | false | false |
-| serde_json | 1.0.157 | 1929571993 | 5769 | 264 | n/a | 6 | true | false |
 </details>
 <!-- estate-metrics managed: end -->
 
