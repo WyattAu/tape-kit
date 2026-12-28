@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-26T19:18:17Z",
-    "commit": "b840c95",
+    "collected_at": "2026-12-23T01:49:31Z",
+    "commit": "d466692",
     "families": {
       "cargo": {
         "data": {
@@ -16,18 +16,18 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T19:18:13Z",
+        "updated_at": "2026-12-23T01:49:28Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-24T00:47:01Z",
+            "at": "2026-12-22T11:46:33Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.167,
+          "pass_rate": 0.179,
           "repo": "WyattAu/tape-kit",
-          "runs_completed": 30,
+          "runs_completed": 28,
           "runs_success": 5,
           "source": "https://github.com/WyattAu/tape-kit/actions",
           "status": "ok",
@@ -35,7 +35,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T19:18:14Z",
+        "updated_at": "2026-12-23T01:49:29Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +52,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T19:18:16Z",
+        "updated_at": "2026-12-23T01:49:30Z",
         "ver": 1
       },
       "competitors": {
@@ -65,11 +65,9 @@
               "github": "WyattAu/tape-kit",
               "license": "MIT",
               "msrv": "n/a",
-              "no_std_support": false,
               "open_issues": 0,
               "stars": 0,
-              "version": "0.1.0",
-              "wasm_support": false
+              "version": "0.1.0"
             }
           ],
           "set": [],
@@ -78,7 +76,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T19:18:17Z",
+        "updated_at": "2026-12-23T01:49:31Z",
         "ver": 1
       },
       "docs": {
@@ -92,12 +90,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T19:18:17Z",
+        "updated_at": "2026-12-23T01:49:31Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 28,
+          "commits_90d": 20,
           "contributors": 2,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -106,7 +104,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T19:18:17Z",
+        "updated_at": "2026-12-23T01:49:31Z",
         "ver": 1
       },
       "graph": {
@@ -125,7 +123,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T19:18:17Z",
+        "updated_at": "2026-12-23T01:49:31Z",
         "ver": 1
       },
       "platform": {
@@ -144,7 +142,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T19:18:16Z",
+        "updated_at": "2026-12-23T01:49:30Z",
         "ver": 1
       },
       "security": {
@@ -156,7 +154,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T19:18:16Z",
+        "updated_at": "2026-12-23T01:49:30Z",
         "ver": 1
       },
       "size": {
@@ -166,281 +164,9 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T19:18:17Z",
+        "updated_at": "2026-12-23T01:49:31Z",
         "ver": 1
       }
-    },
-    "history": {
-      "cargo.downloads": [
-        {
-          "ts": "2026-12-21T09:33:34Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-22T05:11:58Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-22T13:12:21Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-23T01:34:46Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-23T01:35:38Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-23T01:36:42Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-23T01:39:02Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-23T05:00:20Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-23T05:14:16Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-24T05:00:27Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-25T05:00:33Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-26T05:00:22Z",
-          "value": 2.0
-        },
-        {
-          "ts": "2026-12-26T13:03:04Z",
-          "value": 2.0
-        }
-      ],
-      "ci.pass_rate.30d": [
-        {
-          "ts": "2026-12-21T09:33:34Z",
-          "value": 0.238
-        },
-        {
-          "ts": "2026-12-22T05:11:58Z",
-          "value": 0.208
-        },
-        {
-          "ts": "2026-12-22T13:12:21Z",
-          "value": 0.179
-        },
-        {
-          "ts": "2026-12-23T01:34:46Z",
-          "value": 0.179
-        },
-        {
-          "ts": "2026-12-23T01:35:38Z",
-          "value": 0.179
-        },
-        {
-          "ts": "2026-12-23T01:36:42Z",
-          "value": 0.179
-        },
-        {
-          "ts": "2026-12-23T01:39:02Z",
-          "value": 0.179
-        },
-        {
-          "ts": "2026-12-23T05:00:20Z",
-          "value": 0.172
-        },
-        {
-          "ts": "2026-12-23T05:14:16Z",
-          "value": 0.172
-        },
-        {
-          "ts": "2026-12-24T05:00:27Z",
-          "value": 0.167
-        },
-        {
-          "ts": "2026-12-25T05:00:33Z",
-          "value": 0.167
-        },
-        {
-          "ts": "2026-12-26T05:00:22Z",
-          "value": 0.167
-        },
-        {
-          "ts": "2026-12-26T13:03:04Z",
-          "value": 0.167
-        }
-      ],
-      "ci.runs_completed.30d": [
-        {
-          "ts": "2026-12-21T09:33:34Z",
-          "value": 21.0
-        },
-        {
-          "ts": "2026-12-22T05:11:58Z",
-          "value": 24.0
-        },
-        {
-          "ts": "2026-12-22T13:12:21Z",
-          "value": 28.0
-        },
-        {
-          "ts": "2026-12-23T01:34:46Z",
-          "value": 28.0
-        },
-        {
-          "ts": "2026-12-23T01:35:38Z",
-          "value": 28.0
-        },
-        {
-          "ts": "2026-12-23T01:36:42Z",
-          "value": 28.0
-        },
-        {
-          "ts": "2026-12-23T01:39:02Z",
-          "value": 28.0
-        },
-        {
-          "ts": "2026-12-23T05:00:20Z",
-          "value": 29.0
-        },
-        {
-          "ts": "2026-12-23T05:14:16Z",
-          "value": 29.0
-        },
-        {
-          "ts": "2026-12-24T05:00:27Z",
-          "value": 30.0
-        },
-        {
-          "ts": "2026-12-25T05:00:33Z",
-          "value": 30.0
-        },
-        {
-          "ts": "2026-12-26T05:00:22Z",
-          "value": 30.0
-        },
-        {
-          "ts": "2026-12-26T13:03:04Z",
-          "value": 30.0
-        }
-      ],
-      "security.advisories.open": [
-        {
-          "ts": "2026-12-21T09:33:34Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-22T05:11:58Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-22T13:12:21Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-23T01:34:46Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-23T01:35:38Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-23T01:36:42Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-23T01:39:02Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-23T05:00:20Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-23T05:14:16Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-24T05:00:27Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-25T05:00:33Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-26T05:00:22Z",
-          "value": 0.0
-        },
-        {
-          "ts": "2026-12-26T13:03:04Z",
-          "value": 0.0
-        }
-      ],
-      "workspace.crate_count": [
-        {
-          "ts": "2026-12-21T09:33:34Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-22T05:11:58Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-22T13:12:21Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T01:34:46Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T01:35:38Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T01:36:42Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T01:39:02Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T05:00:20Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T05:14:16Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-24T05:00:27Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-25T05:00:33Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-26T05:00:22Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-26T13:03:04Z",
-          "value": 1.0
-        }
-      ]
     },
     "metrics": [
       {
@@ -469,14 +195,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/tape-kit/actions",
         "unit": "ratio",
-        "value": 0.167
+        "value": 0.179
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/tape-kit/actions",
         "unit": "count",
-        "value": 30
+        "value": 28
       },
       {
         "label": "measured",
@@ -491,6 +217,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T19:18:17Z",
+  "updated_at": "2026-12-23T01:49:31Z",
   "ver": 1
 }
