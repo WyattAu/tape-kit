@@ -21,6 +21,9 @@
 //! amortization (treatment faults below control).
 //!
 //! Run: `cargo test --all-features --test thp -- --nocapture`
+//!
+//! Reading 3 (TLB mpki) lives in `examples/thp_tlb.rs`: one arm per
+//! process under `perf stat`, which this in-process test cannot attribute.
 
 #![cfg(all(target_os = "linux", feature = "json", feature = "load"))]
 
