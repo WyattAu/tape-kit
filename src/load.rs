@@ -25,6 +25,27 @@
 //!   copy itself gets THP-amortized, so `tests/thp.rs` records both arms
 //!   rather than asserting an mmap-fewer-faults invariant.
 //!
+//! HP-8 reading 3 addendum (2026-12-28, dTLB mpki via `examples/thp_tlb.rs`:
+//! one arm per process under `perf stat -e dTLB-load-misses,
+//! dTLB-store-misses,instructions`, core-pinned; host enabled=[always],
+//! defrag=[defer+madvise], khugepaged running; 15.3 MiB fixture):
+//!
+//! - THP off vs on over the file mapping (control `MADV_NOHUGEPAGE` vs
+//!   treatment `MADV_HUGEPAGE`+`MADV_SEQUENTIAL`): dTLB-load mpki 129.35
+//!   vs 129.35 (789.1k misses / 6.10M instructions both arms), 65 vs 65
+//!   first-touch faults, scan means 0.030 vs 0.027 ms. A wash, as expected
+//!   while file THP does not take (`hg` attached, `KernelPageSize` 4 kB,
+//!   `FilePmdMapped` 0 — af9a8c0's finding reproduced).
+//! - Status quo (`fs::read_to_string` copy) vs the loader: 13.71M vs 6.10M
+//!   instructions (2.25x), 3412 vs 65 first-touch faults, 15.7 MiB vs 32 kB
+//!   anonymous RSS delta — the RSS/fault/instruction case for mmap holds.
+//!   Honest negative (MS-11): under THP `always` the copy arm is itself
+//!   huge-page-backed and its dTLB mpki is lower (50.08 vs 129.35), so on
+//!   this host the loader trades TLB coverage for RSS and fault count.
+//!   The mpki gap can only close where file THP takes; on this kernel it
+//!   does not, for read-only regular-file mappings (HP-9 keeps the advice
+//!   best-effort; hosts where it does take get the collapse for free).
+//!
 //! Advice failure is never fatal (HP-2): it bumps [`madvise_failures`] and
 //! the load continues on 4 KiB pages. The loader never panics.
 

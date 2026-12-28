@@ -69,6 +69,12 @@ required-features = ["json", "load"]
 name = "gap_report"
 required-features = ["json", "load"]
 
+# HP-8 reading 3 (tests/thp.rs step 4): per-arm TLB mpki / faults / RSS
+# harness; `perf stat` wraps one arm per invocation.
+[[example]]
+name = "thp_tlb"
+required-features = ["json", "load"]
+
 [[example]]
 name = "registry_tool"
 required-features = ["registry", "load"]
