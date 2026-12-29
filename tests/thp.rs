@@ -256,8 +256,23 @@ fn thp_load_fault_delta_and_identical_parse() {
     assert_ne!(treatment_map, libc::MAP_FAILED, "treatment mmap");
     madvise(treatment_addr, len, libc::MADV_HUGEPAGE).expect("treatment hugepage madvise");
     madvise(treatment_addr, len, libc::MADV_SEQUENTIAL).expect("treatment sequential madvise");
-    let treatment_faults = unsafe { scan_faults(treatment_addr, len) };
+    // Fold synchronously when the kernel supports it (MADV_COLLAPSE, 6.1+).
+    // Without this the fault scan races khugepaged: on CI the mapping showed
+    // file_pmd_kb=14336 (folded AFTER the scan) while both arms read 11
+    // faults — engagement without an observable delta, PF-19's trap. Best
+    // effort: kernels without COLLAPSE fall back to the observed-engagement
+    // gate below.
+    match madvise(treatment_addr, len, libc::MADV_COLLAPSE) {
+        Ok(()) => println!("madvise(MADV_COLLAPSE): folded synchronously pre-scan"),
+        Err(e) => println!("madvise(MADV_COLLAPSE) unavailable ({e}); khugepaged timing applies"),
+    }
+    // Engagement snapshot BEFORE the scan: the gate must certify the state
+    // the scan actually ran under. A khugepaged fold that lands after this
+    // snapshot is unobservable by the scan (PF-19) and must not drive the
+    // assertion.
     let treatment_mapping = mapping_for(treatment_addr).expect("treatment in smaps");
+    let treatment_faults = unsafe { scan_faults(treatment_addr, len) };
+    let treatment_mapping_after = mapping_for(treatment_addr).expect("treatment in smaps (post)");
     // SAFETY: unmapping the mapping this test owns.
     unsafe { libc::munmap(treatment_map, len) };
 
@@ -297,10 +312,16 @@ fn thp_load_fault_delta_and_identical_parse() {
         treatment_mapping.vm_flags
     );
 
-    // HP-8 step 3: THP delta asserted only when THP actually took (HP-9:
-    // `hg` without huge pages is advice that did not take, a finding, not a
-    // pass).
-    if treatment_mapping.file_pmd_mapped_kb > 0 || treatment_mapping.kernel_page_size_kb > 4 {
+    // HP-8 step 3: THP delta asserted only when (a) the treatment actually
+    // took (HP-9: `hg` without huge pages is advice that did not take, a
+    // finding, not a pass) AND (b) the control is a clean 4 KiB baseline —
+    // a folded control has no headroom to amortize and strict `<` would be
+    // meaningless (PF-19).
+    let treatment_took =
+        treatment_mapping.file_pmd_mapped_kb > 0 || treatment_mapping.kernel_page_size_kb > 4;
+    let control_clean =
+        control_mapping.file_pmd_mapped_kb == 0 && control_mapping.kernel_page_size_kb <= 4;
+    if treatment_took && control_clean {
         println!(
             "delta: control {} - treatment {} = {} minor faults (ratio {}x)",
             control_faults,
@@ -316,9 +337,17 @@ fn thp_load_fault_delta_and_identical_parse() {
         );
     } else {
         eprintln!(
-            "SKIP THP delta assertion: hg attached but not backed (kernel_page_kb={}, \
-             file_pmd_kb={}) on this host; advice stays best-effort by contract (HP-9)",
-            treatment_mapping.kernel_page_size_kb, treatment_mapping.file_pmd_mapped_kb
+            "SKIP THP delta assertion: treatment_took={} pre-scan (kernel_page_kb={}, \
+             file_pmd_kb={}; post-scan file_pmd_kb={}) control_clean={} (kernel_page_kb={}, \
+             file_pmd_kb={}); advice stays best-effort by contract (HP-9), PF-19 requires \
+             engagement before an assertion",
+            treatment_took,
+            treatment_mapping.kernel_page_size_kb,
+            treatment_mapping.file_pmd_mapped_kb,
+            treatment_mapping_after.file_pmd_mapped_kb,
+            control_clean,
+            control_mapping.kernel_page_size_kb,
+            control_mapping.file_pmd_mapped_kb
         );
     }
 
