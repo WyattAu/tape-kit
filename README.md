@@ -55,7 +55,7 @@ envelope codec (`kind: quant.tape.v1`).
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | tape-kit | 0.1.0 | 2 | 0 | 1 | n/a | 5 | false | false |
-| serde_json | 1.0.157 | 1956946699 | 5773 | 275 | n/a | 6 | true | false |
+| serde_json | 1.0.158 | 1963019079 | 5773 | 274 | n/a | 6 | true | false |
 </details>
 
 ```mermaid
@@ -81,7 +81,7 @@ xychart-beta
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | tape-kit | 0.1.0 | 2 | 0 | 1 | n/a | 5 | false | false |
-| serde_json | 1.0.157 | 1956946699 | 5773 | 275 | n/a | 6 | true | false |
+| serde_json | 1.0.158 | 1963019079 | 5773 | 274 | n/a | 6 | true | false |
 </details>
 <!-- estate-metrics managed: end -->
 
