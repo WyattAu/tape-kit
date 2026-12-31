@@ -54,7 +54,7 @@ pub const FACTORS_ENVELOPE_KIND: &str = "quant.factors.v1";
 pub const RATES_ENVELOPE_KIND: &str = "quant.rates.v1";
 
 /// Milliseconds in one civil day.
-const DAY_MS: i64 = 86_400_000;
+const DAY_MS: i64 = units::time::SECS_PER_DAY as i64 * units::time::MILLIS_PER_SECOND as i64;
 
 /// Category of one catalogued dataset.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]

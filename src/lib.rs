@@ -287,7 +287,7 @@ impl Tape {
 }
 
 /// One UTC day in milliseconds.
-const DAY_MS: i64 = 86_400_000;
+const DAY_MS: i64 = units::time::SECS_PER_DAY as i64 * units::time::MILLIS_PER_SECOND as i64;
 
 /// Saturday/Sunday for a unix day number.
 ///

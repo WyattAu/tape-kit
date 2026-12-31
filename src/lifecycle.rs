@@ -35,7 +35,7 @@ use crate::catalog::{
 pub const MANIFEST_KIND: &str = "quant.data-manifest.v1";
 
 /// Seconds in one civil day.
-const DAY_SECS: u64 = 86_400;
+const DAY_SECS: u64 = units::time::SECS_PER_DAY;
 
 // ---------------------------------------------------------------------
 // Storage classes

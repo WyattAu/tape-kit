@@ -71,7 +71,7 @@ pub fn series_close(a: f64, b: f64) -> bool {
 pub type Day = i64;
 
 /// Milliseconds in one civil day.
-const DAY_MS: i64 = 86_400_000;
+const DAY_MS: i64 = units::time::SECS_PER_DAY as i64 * units::time::MILLIS_PER_SECOND as i64;
 
 /// Parse `YYYY-MM-DD` into a [`Day`]; invalid civil dates are `None`.
 #[must_use]

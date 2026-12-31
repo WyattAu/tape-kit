@@ -35,6 +35,7 @@ catalog = ["registry", "load"]
 lifecycle = ["catalog"]
 
 [dependencies]
+units-kit = "0.2" # estate unit constants
 thiserror = { version = "2", default-features = false }
 serde = { version = "1", default-features = false, features = ["derive", "alloc"], optional = true }
 serde_json = { version = "1", features = ["std"], optional = true }

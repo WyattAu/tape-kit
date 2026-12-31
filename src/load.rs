@@ -57,7 +57,7 @@ use std::sync::atomic::{AtomicU64, Ordering};
 
 /// Files at or above this size are memory mapped (2 MiB = one PMD huge
 /// page, the HP threshold for a region worth advising).
-pub const HUGEPAGE_MIN_BYTES: u64 = 2 * 1024 * 1024;
+pub const HUGEPAGE_MIN_BYTES: u64 = 2 * units::bytes::MIB;
 
 static MADVISE_FAILURES: AtomicU64 = AtomicU64::new(0);
 
